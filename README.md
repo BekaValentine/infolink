@@ -2,6 +2,12 @@
 
 A local hypermedia knowledge organizer. Thoughts (notes, images, audio, video and captured web pages) are joined by frames: structured relationships in which every participant plays a named role.
 
+## Contributing / PRs
+
+DO NOT SEND ME PRs.
+
+Feel free to make feature requests but do NOT make PRs, I am NOT going to merge them. I don't want to deal with slop mods. I have taste and discretion, MY vibecode isn't slop, thank you very much.
+
 ## Run it
 
 You need Python 3.9 or newer. Nothing else needs installing.
