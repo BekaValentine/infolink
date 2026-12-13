@@ -1,0 +1,112 @@
+/*
+  @name Leaf
+  @description Gen X Soft Club, earthy: sage, moss, tan and black, Helvetica set like transit signage, film grain.
+  @swatch #E4E0D6 #161714 #8A9A7B #A07F5B
+
+  Leaf is Infolink's default look. Every variable below is one a theme can change.
+  To make your own theme, copy this file, rename it, change the name line above, and edit the values.
+  A theme can also add ordinary CSS rules after its variables.
+*/
+:root {
+  /* the Ghost Dot logo, drawn for this theme: an SVG in themes/logos (also used as the tab icon) */
+  --logo: url("/static/themes/logos/leaf.svg");
+  --ground: #E4E0D6;
+  --bone: #F2EFE8;
+  --paper: #FAF8F3;
+  --black: #161714;
+  --ink: #1E1F1C;
+  --ink-2: #46463F;
+  --muted: #66655E;
+  --line: #C9C3B6;
+  --hair: #DAD4C8;
+  --sage: #8A9A7B;
+  --moss: #5E6B4E;
+  --forest: #2F3A2E;
+  --tan: #B89C7A;
+  --camel: #A07F5B;
+  --leather: #6E5440;
+  --steel: #7D8A93;
+  --rust: #A4542F;
+  --pending: #6C6478;
+  --live: #4E7A4A;
+  --drift: #B0802F;
+  --gone: #9B3B2A;
+  --font: "Helvetica Neue", Helvetica, "Nimbus Sans", Arial, sans-serif;
+  --font-display: var(--font);
+  --display-weight: 700;
+  --display-tracking: -.03em;
+  --r: 3px;
+  --pill: 16px;
+  --accent: var(--sage);
+  --text: #2A2B27;
+  --band-bg: var(--black);
+  --band-ink: #EDEAE2;
+  --band-ink-2: #CFCBC1;
+  --band-line: #3C3D38;
+  --band-field: #22231F;
+  --band-muted: #8E8D85;
+  --band-hover: #2A2B26;
+  --band-hover-line: #5A5B54;
+  --banner-bg: #DCD3BF;
+  --banner-ink: #3E3423;
+  --ground-image: none;
+  --grain: .22;
+  --view-bg: rgba(242,239,232,.72);
+  --panel-bg: rgba(250,248,243,.8);
+  --reader-bg: rgba(250,248,243,.86);
+  --modal-bg: rgba(250,248,243,.94);
+  --label: #8F8B80;
+  --ring: #CFC9BC;
+  --scroll-thumb: #B9B3A6;
+  --tile-bg: var(--paper);
+  --tile-image: none;
+  --tile-border: var(--ink-2);
+  --tile-radius: var(--r);
+  --tile-shadow: 0 1px 0 rgba(0,0,0,.04), 0 8px 18px rgba(40,38,30,.06);
+  --tile-hover: var(--moss);
+  --center-bg: var(--black);
+  --center-image: none;
+  --center-ink: #F2EFE8;
+  --center-kick: #A9A69C;
+  --center-sub: #B9B6AC;
+  --center-border: var(--black);
+  --center-shadow: 0 20px 40px rgba(22,23,20,.28);
+  --plus-bg: var(--sage);
+  --plus-ink: var(--black);
+  --plus-hover: #A3B293;
+  --stretch-bg: #E9ECE3;
+  --wave-bg: #161714;
+  --wave-fg: #8A9A7B;
+  --rd-ink: #FFFFFF;
+  --k-note: var(--ink);
+  --k-image: var(--moss);
+  --k-video: var(--steel);
+  --k-audio: var(--camel);
+  --k-web: var(--rust);
+  --k-frame: var(--forest);
+  --changed-bg: #F6EEDC;
+  --changed-line: #E2CFA4;
+  --del-bg: #F3E1D6;
+  --ins-bg: #E2E9DA;
+  --role-filter: none;
+  --scheme: light;
+}
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.band-row button.ws-btn { padding: 0 12px 3px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.rels li.rel-row .unlink { padding: 2.5px 7px 5.5px 7px; }
+.ts-ctl button { padding: 0 6px 3px 6px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1.5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

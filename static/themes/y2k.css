@@ -1,0 +1,115 @@
+/*
+  @name Y2K
+  @description Turn-of-the-millennium futurism: chrome, translucent Bondi-blue plastic, glossy gel buttons, aqua and lime, rounded techno type.
+  @swatch #E3EDF4 #0A7FAE #9BDC3A #C0CBD5
+
+  Chrome and translucent plastic, blobby rounded forms, gradients and gloss.
+  Fonts fall back gracefully: Eurostile or Michroma for headings if installed,
+  then Trebuchet; Verdana for text, as on so many sites of the period.
+*/
+:root {
+  --logo: url("/static/themes/logos/y2k.svg");
+  --ground: #DDE7EE;
+  --bone: #EAF2F7;
+  --paper: #F8FBFD;
+  --black: #0D2033;
+  --ink: #10233A;
+  --ink-2: #33495F;
+  --muted: #4E6176;
+  --line: #A9BCCB;
+  --hair: #C9D7E2;
+  --sage: #9BDC3A;
+  --moss: #3D8B1E;
+  --forest: #0B5F86;
+  --steel: #0A7FAE;
+  --pending: #8A4FB8;
+  --font: Verdana, Tahoma, Geneva, sans-serif;
+  --font-display: "Eurostile", "Microgramma D Extended", "Michroma", "Orbitron", "Trebuchet MS", sans-serif;
+  --display-weight: 700;
+  --display-tracking: .01em;
+  --r: 10px;
+  --pill: 999px;
+  --accent: #7FE3FF;
+  --text: #17293F;
+  --band-bg: linear-gradient(180deg, #FFFFFF 0%, #DCE4EB 42%, #A9B6C2 50%, #CBD5DE 62%, #F1F5F8 100%);
+  --band-ink: #0D2033;
+  --band-ink-2: #22384F;
+  --band-line: rgba(13, 32, 51, .28);
+  --band-field: rgba(255, 255, 255, .8);
+  --band-muted: #5A6D80;
+  --band-hover: rgba(255, 255, 255, .75);
+  --band-hover-line: #0A7FAE;
+  --banner-bg: #CDEFFB;
+  --banner-ink: #0D2033;
+  --ground-image: radial-gradient(620px 420px at 8% 18%, rgba(0, 184, 240, .22), transparent 62%),
+    radial-gradient(560px 520px at 92% 86%, rgba(155, 220, 58, .22), transparent 62%),
+    radial-gradient(700px 480px at 68% -6%, rgba(255, 90, 190, .12), transparent 60%),
+    linear-gradient(180deg, #EEF4F8 0%, #D7E3EC 100%);
+  --grain: 0;
+  --view-bg: rgba(255, 255, 255, .36);
+  --panel-bg: rgba(255, 255, 255, .58);
+  --reader-bg: rgba(245, 250, 253, .8);
+  --modal-bg: rgba(245, 250, 253, .93);
+  --label: #4E6176;
+  --ring: rgba(10, 127, 174, .3);
+  --scroll-thumb: #8FB4CB;
+  --tile-bg: rgba(255, 255, 255, .5);
+  --tile-image: linear-gradient(180deg, rgba(255, 255, 255, .95) 0%, rgba(255, 255, 255, .45) 46%, rgba(195, 232, 250, .4) 54%, rgba(255, 255, 255, .62) 100%);
+  --tile-border: rgba(10, 127, 174, .45);
+  --tile-radius: 14px;
+  --tile-shadow: 0 6px 16px rgba(0, 80, 140, .12), inset 0 1px 0 #FFFFFF;
+  --tile-hover: #0A7FAE;
+  --center-bg: #07739F;
+  --center-image: linear-gradient(180deg, rgba(255, 255, 255, .5) 0%, rgba(255, 255, 255, .12) 44%, rgba(255, 255, 255, 0) 54%, rgba(120, 225, 255, .32) 100%);
+  --center-ink: #FFFFFF;
+  --center-kick: rgba(255, 255, 255, .82);
+  --center-sub: rgba(255, 255, 255, .88);
+  --center-border: #05597C;
+  --center-shadow: 0 18px 40px rgba(0, 100, 160, .35), inset 0 1px 0 rgba(255, 255, 255, .6);
+  --plus-bg: linear-gradient(180deg, #E4FFAE 0%, #A6E84A 48%, #7CC51F 52%, #B8F060 100%);
+  --plus-ink: #10233A;
+  --plus-solid: #A6E84A;        /* for SVG, which can't use the gradients */
+  --plus-solid-hover: #B8F060;
+  --plus-hover: linear-gradient(180deg, #F1FFD0 0%, #B8F060 50%, #8FD630 100%);
+  --stretch-bg: rgba(205, 239, 251, .6);
+  --wave-bg: #0B1F33;
+  --wave-fg: #7FE3FF;
+}
+
+.tile { backdrop-filter: blur(8px); }
+.tile.center { border-radius: 22px; }
+.tile.center .name { letter-spacing: .01em; }
+.tile .kick { letter-spacing: .1em; }
+.brand { font-family: var(--font-display); text-transform: uppercase; letter-spacing: .08em; font-size: 19px; }
+.band { box-shadow: 0 2px 10px rgba(13, 32, 51, .18); }
+.actions button, .ghost-light, .search input { background: linear-gradient(180deg, #FFFFFF 0%, #E6EDF3 50%, #D4DEE7 51%, #F2F6F9 100%); color: var(--band-ink); }
+.actions button:hover, .ghost-light:hover:not(:disabled) { background: linear-gradient(180deg, #FFFFFF 0%, #CDEFFB 50%, #9FDDF5 51%, #E2F7FF 100%); }
+.btn { background: linear-gradient(180deg, #FFFFFF 0%, #EEF3F7 50%, #E0E8EF 51%, #F6F9FB 100%); border-color: #9DB3C4; }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: linear-gradient(180deg, #7FE3FF 0%, #20A9DD 48%, #0A7FAE 52%, #3DBDEB 100%); border-color: #05597C; color: #FFFFFF; text-shadow: 0 1px 0 rgba(0, 60, 100, .4); }
+.view-tabs button[aria-selected="true"] .rd { background: #FFFFFF; color: #0A7FAE; }
+.view-tabs button { background: rgba(255, 255, 255, .6); }
+.rd.note { background: #10233A; } .rd.image { background: #2E8B3A; } .rd.video { background: #0A7FAE; }
+.rd.audio { background: #F2A33A; color: #10233A; } .rd.web { background: #C2287A; } .rd.frame { background: #5B3FA0; }
+.region-label, .k { font-family: var(--font-display); letter-spacing: .12em; }
+.neighbourhood-stage svg.links { filter: saturate(2.1) brightness(1.08); }
+.view { border-radius: 18px; border-color: rgba(10, 127, 174, .3); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .8); }
+.scrubber { border-radius: 18px; }
+.scrub-track input { accent-color: #0A7FAE; }
+.modal-card, .pop { border-radius: 16px; }
+.counts { border-top-color: #0A7FAE; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .ws-acts button.btn { padding: 2px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.band-row button.ghost-light { padding: 0 15px 0 13px; }
+.bf-frames button { padding: 8.5px 10px 5.5px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.frames-list button { padding: 9px 10px 7px 10px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.idx-row span.rd { padding: 1px 0 1px 0; }
+.opts button.add-opt { padding: 6.5px 9px 5.5px 9px; }
+.qv .q-tabs button { padding: 10px 6px 8px 6px; }
+.r-tools button.btn.dark { padding: 2px 14px 0 12px; }
+/* end of text centring */

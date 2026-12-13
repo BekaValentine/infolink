@@ -1,0 +1,64 @@
+/*
+  @name Mono Scan
+  @description Stark black and white with red alert highlights and a scanning bar on the focused thought.
+  @swatch #07080B #FFFFFF #FF3344 #3FD8FF
+*/
+:root {
+  --logo: url("/static/themes/logos/mono-scan.svg");
+  --scheme: dark; --ground: #07080B; --bone: #11131A; --paper: #0B0D12; --black: #000;
+  --ink: #FFFFFF; --ink-2: #C8D0DC; --muted: #8A93A6; --line: #2A2F3C; --hair: #181B24;
+  --sage: #3FD8FF; --moss: #3FD8FF; --forest: #3FD8FF; --steel: #3FD8FF; --rust: #FF3344; --camel: #FFC23F; --pending: #A88CFF;
+  --live: #3FD8FF; --drift: #FFC23F; --gone: #FF3344;
+  --font: "Share Tech Mono", "OCR A Std", "Consolas", "Courier New", monospace; --font-display: var(--font);
+  --display-weight: 700; --display-tracking: .08em; --r: 0; --pill: 0; --accent: #3FD8FF; --text: #E6EAF0;
+  --band-bg: #000; --band-ink: #FFF; --band-ink-2: #C8D0DC; --band-line: #2A2F3C; --band-field: #07080B;
+  --band-muted: #6E7690; --band-hover: #FF3344; --band-hover-line: #FF3344;
+  --ground-image: linear-gradient(90deg, rgba(255, 255, 255, .03) 1px, transparent 1px) 0 0 / 80px 80px,
+    linear-gradient(rgba(255, 255, 255, .03) 1px, transparent 1px) 0 0 / 80px 80px; --grain: 0;
+  --view-bg: rgba(7, 8, 11, .7); --panel-bg: #0B0D12; --reader-bg: #090A0E; --modal-bg: #0B0D12;
+  --label: #8A93A6; --ring: rgba(255, 255, 255, .08); --scroll-thumb: #FF3344;
+  --tile-bg: #0B0D12; --tile-image: linear-gradient(90deg, #3FD8FF 0 3px, transparent 3px); --tile-border: #2A2F3C;
+  --tile-radius: 0; --tile-shadow: none; --tile-hover: #FF3344;
+  --center-bg: #0B0D12; --center-image: linear-gradient(90deg, #FF3344 0 6px, transparent 6px);
+  --center-ink: #FFFFFF; --center-kick: #FF3344; --center-sub: #8A93A6; --center-border: #FF3344; --center-shadow: 0 0 0 1px #000, 0 0 30px rgba(255, 51, 68, .25);
+  --plus-bg: #FF3344; --plus-ink: #000; --plus-hover: #FF6B78;
+  --stretch-bg: #11131A; --wave-bg: #000; --wave-fg: #3FD8FF;
+  --rd-ink: #000; --k-note: #FFFFFF; --k-image: #3FD8FF; --k-video: #A88CFF; --k-audio: #FFC23F; --k-web: #FF3344; --k-frame: #7CFFB0;
+  --changed-bg: #241C08; --changed-line: #FFC23F; --del-bg: #2A0A0E; --ins-bg: #082430; --role-filter: brightness(1.9) saturate(1.3);
+}
+.tile .name, .tile .kick, .k, .region-label, .r-title, .view-title, .modal-card h2, .brand, .btn, .view-tabs button, .actions button { text-transform: uppercase; }
+.brand { letter-spacing: .3em; }
+/* a highlight bar sweeps down the focused card */
+.tile.center::after { content: ""; position: absolute; left: 0; right: 0; height: 18px; top: 0; background: rgba(63, 216, 255, .18); animation: sh-scan 2.6s linear infinite; pointer-events: none; }
+@keyframes sh-scan { from { top: 0; opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } to { top: calc(100% - 18px); opacity: 0; } }
+.btn, .view-tabs button, .actions button, .ghost-light { background: #0B0D12; border: 1px solid #2A2F3C; color: #FFF; letter-spacing: .08em; }
+.btn:hover, .view-tabs button:hover, .actions button:hover { border-color: #FF3344; color: #FF3344; background: #0B0D12; }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #FFFFFF; color: #000; border-color: #FFF; }
+.view-tabs button[aria-selected="true"] .rd { background: #000; color: #FFF; }
+.view { border-color: #2A2F3C; border-radius: 0; }
+.modal-card, .pop, .tip { border-radius: 0; border: 1px solid #FF3344; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .opts button.btn, .q-bar button.btn.dark, .ws-acts button.btn { padding: 4px 12px 0 14px; }
+#view-tabs span.rd { padding: 3px 0 0 1.5px; }
+.ac-close span.rd, .r-kick span.rd, .tlv-card span.rd { padding: 2.5px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 2.5px 14px 0 14px; }
+.bf-frames button { padding: 9px 10px 5px 10px; }
+.bf-roles span.chip { padding: 3px 9px 1px 9px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 3.5px 0 0 0; }
+.frames-list button { padding: 9.5px 10px 6.5px 10px; }
+.gz-also button.gz-tag { padding: 3px 8px 1px 8px; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 3px 7px 0 7px; }
+.idx-row span.rd { padding: 2px 0 0 0; }
+.isl-ctl button, .ts-ctl button { padding: 2.5px 6px 0 6px; }
+.name span.rd { padding: 3px 0 0 0; }
+.opts button.add-opt { padding: 7.5px 9px 4.5px 9px; }
+.qv .q-tabs button { padding: 11px 6px 7px 6px; }
+.r-tools button.btn, .r-tools button.btn.dark { padding: 4px 13px 0 13px; }
+.slot button.fill { padding: 4px 12px 2px 12px; }
+.view-tabs button { padding: 2.5px 8px 0 5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

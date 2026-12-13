@@ -1,0 +1,64 @@
+/*
+  @name Blue Glass
+  @description Translucent blue towers of text over a purple circuit grid, white capitals, with data pulses running along the links.
+  @swatch #05061A #2E6BFF #8C4BFF #FFFFFF
+*/
+:root {
+  --logo: url("/static/themes/logos/blue-glass.svg");
+  --scheme: dark; --ground: #05061A; --bone: #0C1030; --paper: rgba(20, 50, 160, .28); --black: #000;
+  --ink: #FFFFFF; --ink-2: #D6E2FF; --muted: #9AA6E0; --line: #2C3478; --hair: #161C4A;
+  --sage: #3FF2FF; --moss: #3FF2FF; --forest: #2E6BFF; --steel: #6FA0FF; --rust: #FF3B4E; --camel: #FFD23F; --pending: #B07CFF;
+  --live: #3FF2FF; --drift: #FFD23F; --gone: #FF3B4E;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif; --font-display: var(--font);
+  --display-weight: 700; --display-tracking: .02em; --r: 0; --pill: 0; --accent: #3FF2FF; --text: #EEF3FF;
+  --band-bg: #000; --band-ink: #FFFFFF; --band-ink-2: #D6E2FF; --band-line: #8C4BFF; --band-field: #05061A;
+  --band-muted: #8A90C8; --band-hover: rgba(140, 75, 255, .2); --band-hover-line: #3FF2FF;
+  --ground-image: repeating-linear-gradient(0deg, rgba(140, 75, 255, .22) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(90deg, rgba(140, 75, 255, .22) 0 1px, transparent 1px 48px),
+    radial-gradient(1200px 700px at 50% 0%, rgba(46, 107, 255, .22), transparent 70%); --grain: 0;
+  --view-bg: rgba(5, 6, 26, .45); --panel-bg: #0A0D2A; --reader-bg: rgba(5, 6, 26, .95); --modal-bg: #0A0D2A;
+  --label: #9AA6E0; --ring: rgba(140, 75, 255, .35); --scroll-thumb: #8C4BFF;
+  --tile-bg: rgba(30, 80, 230, .26); --tile-image: linear-gradient(180deg, rgba(140, 180, 255, .16), rgba(30, 80, 230, 0) 70%);
+  --tile-border: rgba(140, 180, 255, .7); --tile-radius: 0; --tile-shadow: none; --tile-hover: #3FF2FF;
+  --center-bg: rgba(46, 107, 255, .62); --center-image: none; --center-ink: #FFFFFF; --center-kick: #D6E2FF; --center-sub: #D6E2FF;
+  --center-border: #B8D0FF; --center-shadow: none;
+  --plus-bg: #3FF2FF; --plus-ink: #000; --plus-hover: #9FF8FF;
+  --stretch-bg: #0C1030; --wave-bg: #000; --wave-fg: #3FF2FF;
+  --rd-ink: #05061A; --k-note: #FFFFFF; --k-image: #3FF2FF; --k-video: #6FA0FF; --k-audio: #FFD23F; --k-web: #FF3B4E; --k-frame: #B07CFF;
+  --changed-bg: #24200A; --changed-line: #FFD23F; --del-bg: #2A0A14; --ins-bg: #0A2430; --role-filter: brightness(1.9) saturate(1.4);
+}
+.tile { backdrop-filter: blur(3px); }
+.tile .name, .tile .kick, .k, .region-label, .r-title, .view-title, .modal-card h2, .brand, .btn, .view-tabs button, .actions button { text-transform: uppercase; }
+.tile .name { letter-spacing: .03em; }
+.band { border-bottom: 2px solid #8C4BFF; }
+.brand { letter-spacing: .2em; }
+/* data pulses: solid links become streams of moving light */
+.neighbourhood-stage svg.links line:not([stroke-dasharray]) { stroke-dasharray: 26 8; animation: hk-pulse 1.4s linear infinite; }
+@keyframes hk-pulse { to { stroke-dashoffset: -34; } }
+.btn, .view-tabs button, .actions button, .ghost-light { background: rgba(30, 80, 230, .25); border: 1px solid rgba(140, 180, 255, .7); color: #FFF; letter-spacing: .06em; }
+.btn:hover, .view-tabs button:hover, .actions button:hover { border-color: #3FF2FF; background: rgba(63, 242, 255, .15); }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #3FF2FF; color: #05061A; border-color: #3FF2FF; }
+.view-tabs button[aria-selected="true"] .rd { background: #05061A; color: #3FF2FF; }
+.view { border-color: #2C3478; border-radius: 0; }
+.modal-card, .pop, .tip { border-radius: 0; border: 1px solid rgba(140, 180, 255, .7); }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .form button.btn.dark, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.actions-row button.btn.dark, .gap-head button.btn { padding: 3px 12.5px 0 13.5px; }
+.band-row button.ws-btn { padding: 0 12px 3px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.rels li.rel-row .unlink { padding: 2.5px 7px 5.5px 7px; }
+.ts-ctl button { padding: 0 6px 3px 6px; }
+.view-tabs button { padding: 1.5px 8px 0 5px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1.5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

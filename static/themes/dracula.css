@@ -1,0 +1,105 @@
+/*
+  @name Dracula
+  @description The popular dark editor theme: deep blue-grey with purple, pink, cyan and green, monospaced headings.
+  @swatch #282A36 #BD93F9 #FF79C6 #50FA7B
+*/
+:root {
+  --logo: url("/static/themes/logos/dracula.svg");
+  --scheme: dark;
+  --ground: #282A36;
+  --bone: #343746;
+  --paper: #2F3241;
+  --black: #1E1F29;
+  --ink: #F8F8F2;
+  --ink-2: #D6D6E0;
+  --muted: #9AA3CF;
+  --line: #44475A;
+  --hair: #3A3D4E;
+  --sage: #50FA7B;
+  --moss: #50FA7B;
+  --forest: #8BE9FD;
+  --steel: #8BE9FD;
+  --rust: #FF5555;
+  --camel: #FFB86C;
+  --pending: #BD93F9;
+  --live: #50FA7B;
+  --drift: #F1FA8C;
+  --gone: #FF5555;
+  --font: system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Consolas, monospace;
+  --display-weight: 700;
+  --display-tracking: -.01em;
+  --r: 6px;
+  --pill: 8px;
+  --accent: #BD93F9;
+  --text: #F8F8F2;
+  --band-bg: #21222C;
+  --band-ink: #F8F8F2;
+  --band-ink-2: #D6D6E0;
+  --band-line: #44475A;
+  --band-field: #282A36;
+  --band-muted: #8A93BF;
+  --band-hover: #343746;
+  --band-hover-line: #FF79C6;
+  --ground-image: radial-gradient(900px 600px at 100% 0%, rgba(189, 147, 249, .12), transparent 60%);
+  --grain: 0;
+  --view-bg: rgba(33, 34, 44, .6);
+  --panel-bg: #2F3241;
+  --reader-bg: #21222C;
+  --modal-bg: #282A36;
+  --label: #8A93BF;
+  --ring: #44475A;
+  --scroll-thumb: #6272A4;
+  --tile-bg: #2F3241;
+  --tile-image: none;
+  --tile-border: #44475A;
+  --tile-radius: 6px;
+  --tile-shadow: 0 6px 18px rgba(0, 0, 0, .25);
+  --tile-hover: #FF79C6;
+  --center-bg: #BD93F9;
+  --center-image: none;
+  --center-ink: #1E1F29;
+  --center-kick: rgba(30, 31, 41, .75);
+  --center-sub: rgba(30, 31, 41, .8);
+  --center-border: #BD93F9;
+  --center-shadow: 0 18px 44px rgba(189, 147, 249, .28);
+  --plus-bg: #50FA7B;
+  --plus-ink: #1E1F29;
+  --plus-hover: #8AFCA8;
+  --stretch-bg: #343746;
+  --wave-bg: #1E1F29;
+  --wave-fg: #BD93F9;
+  --rd-ink: #1E1F29;
+  --k-note: #F8F8F2;
+  --k-image: #50FA7B;
+  --k-video: #8BE9FD;
+  --k-audio: #FFB86C;
+  --k-web: #FF79C6;
+  --k-frame: #BD93F9;
+  --changed-bg: #3D3A2A;
+  --changed-line: #6E6A3A;
+  --del-bg: #4A2734;
+  --ins-bg: #23402E;
+  --role-filter: brightness(1.8) saturate(1.4);
+}
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #BD93F9; color: #1E1F29; border-color: #BD93F9; }
+.view-tabs button[aria-selected="true"] .rd { background: #1E1F29; color: #BD93F9; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.band-row button.ws-btn { padding: 0 12px 3px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.rels li.rel-row .unlink { padding: 2.5px 7px 5.5px 7px; }
+.ts-ctl button { padding: 0 6px 3px 6px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1.5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

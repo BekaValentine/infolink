@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infolink clipper</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link id="theme-css" rel="stylesheet" href="/static/themes/leaf.css">
+<style>
+  /* The clip window: a small page the clipper bookmarklet opens. See clip.py for how clips travel. */
+  body.clip-page { display: block; height: auto; min-height: 100vh; background: var(--paper); color: var(--text); font-family: var(--font); margin: 0; }
+  .clip { padding: 22px 24px 28px; max-width: 560px; }
+  .clip h1 { font-family: var(--font-display); font-weight: var(--display-weight); letter-spacing: var(--display-tracking); font-size: 24px; line-height: 1.15; margin: 6px 0 6px; color: var(--ink); }
+  .clip .sub { color: var(--muted); margin: 0 0 14px; font-size: 13.5px; overflow-wrap: anywhere; }
+  .clip ul { list-style: none; margin: 0 0 14px; padding: 0; border-top: 1px solid var(--hair); }
+  .clip li { display: flex; gap: 9px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--hair); font-size: 14px; }
+  .clip li a { color: var(--ink); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .clip li a:hover { text-decoration: underline; }
+  .clip .zone { margin-left: auto; color: var(--muted); font-size: 11.5px; flex: none; }
+  .clip .problems { color: var(--rust); font-size: 13px; margin: 0 0 14px; padding-left: 18px; }
+  .clip .problems li { display: list-item; border: 0; padding: 2px 0; font-size: 13px; }
+  .clip a.btn { text-decoration: none; display: inline-flex; align-items: center; }
+  .clip .acts { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .clip .later { color: var(--muted); font-size: 12px; margin-left: auto; }
+  .clip .err { color: var(--rust); font-weight: 600; }
+</style>
+</head>
+<body class="clip-page">
+<main class="clip" aria-live="polite">
+  <div class="k">Infolink clipper</div>
+  <h1 id="head">Waiting for the clip…</h1>
+  <p class="sub" id="sub">The page you clipped is handing it over.</p>
+  <div id="out"></div>
+</main>
+<script>
+// How a clip gets here (see clip.py): a form-sent clip arrives already saved, with its outcome filled in here by
+// the server (otherwise RESULT is null); the Capture page bookmarklet puts the page in this window's #fragment;
+// the Infolink clipper hands its queue over by postMessage.
+const RESULT = __CLIP_RESULT__;
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const LETTER = { note: "T", web: "W", image: "I", audio: "A", video: "V" };
+let closeTimer = null;
+
+function say(head, sub) { $("#head").textContent = head; $("#sub").textContent = sub || ""; }
+
+// Show what was saved, tell any open Infolink tab to reload, and close by ourselves unless something went wrong.
+function show(r) {
+  if (r.error) return failed(r.error);
+  const n = r.made.length;
+  if (n) say(`Saved ${n} ${n === 1 ? "thought" : "thoughts"} to ${r.workspace.name}`, r.page ? `From ${r.page.title}${r.page.new ? " (new in the Frontier)" : ""}` : "");
+  else say(r.page.new ? `Captured the page in ${r.workspace.name}` : `This page is already in ${r.workspace.name}`, r.page.new ? "It's in the Frontier, and the Wayback Machine has been asked to keep a copy." : "");
+  const rows = (n ? r.made : [{ id: r.page.id, kind: "web", title: r.page.title }]).map((t) => `<li><span class="rd ${esc(t.kind)}" aria-hidden="true">${LETTER[t.kind] || "T"}</span><a href="/#${encodeURIComponent(t.id)}" target="_blank" rel="noopener">${esc(t.title)}</a></li>`);
+  const problems = (r.problems || []).map((p) => `<li>${esc(p)}</li>`).join("");
+  $("#out").innerHTML = `<ul>${rows.join("")}</ul>${problems ? `<ul class="problems">${problems}</ul>` : ""}
+    <div class="acts"><a class="btn dark" href="/#${encodeURIComponent((r.page || r.made[0] || {}).id || "")}" target="_blank" rel="noopener">Open in Infolink</a>
+    <button class="btn" id="close">Close</button><span class="later" id="later"></span></div>`;
+  $("#close").onclick = () => window.close();
+  try { new BroadcastChannel("infolink").postMessage({ type: "clipped", ws: r.workspace.id, count: n, title: r.page ? r.page.title : "the web", focus: r.page && r.page.id }); } catch (e) { }
+  if (!problems) countdown(8);
+}
+function countdown(s) {
+  const tick = () => { if (s <= 0) return window.close(); $("#later").textContent = `Closes in ${s} s`; s--; closeTimer = setTimeout(tick, 1000); };
+  tick();
+  // Hovering or focusing the window keeps it open.
+  const stop = () => { clearTimeout(closeTimer); $("#later").textContent = ""; };
+  document.addEventListener("pointerenter", stop, { once: true });
+  document.addEventListener("keydown", stop, { once: true });
+}
+function failed(msg, retry) {
+  say("Couldn't save the clip", "");
+  $("#out").innerHTML = `<p class="err">${esc(msg)}</p><div class="acts">${retry ? `<button class="btn dark" id="again">Try again</button>` : ""}<button class="btn" id="close">Close</button></div>`;
+  $("#close").onclick = () => window.close();
+  if (retry) $("#again").onclick = retry;
+}
+async function save(payload) {
+  const n = (payload.items || []).length;
+  say(n ? `Saving ${n} ${n === 1 ? "item" : "items"}…` : "Capturing the page…", payload.page && payload.page.title ? `From ${payload.page.title}` : "");
+  $("#out").innerHTML = "";
+  try {
+    const r = await fetch("/api/clip", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(j.error || r.statusText);
+    show(j);
+  } catch (e) {
+    failed(e.message === "Failed to fetch" ? "Infolink isn't answering. Is it still running?" : e.message, () => save(payload));
+  }
+}
+
+const fromAddress = new URLSearchParams(location.hash.slice(1));
+if (RESULT) show(RESULT);
+else if (fromAddress.get("capture")) {
+  // Wipe the page details and token from this window's address and history before saving.
+  history.replaceState(null, "", location.pathname);
+  save({ token: fromAddress.get("token"), page: { url: fromAddress.get("url"), title: fromAddress.get("title") }, items: [], note: "" });
+}
+else if (window.opener) {
+  // Say we're ready until the clip arrives (the clipper may still be reading files), then confirm we have it.
+  let got = false;
+  const ping = setInterval(() => { try { window.opener.postMessage({ type: "infolink-clip-ready" }, "*"); } catch (e) { } }, 300);
+  setTimeout(() => { if (!got) { clearInterval(ping); failed("The clip never arrived. Press Send in the clipper again."); } }, 60000);
+  window.addEventListener("message", (e) => {
+    if (got || e.source !== window.opener || !e.data || e.data.type !== "infolink-clip") return;
+    got = true;
+    clearInterval(ping);
+    e.source.postMessage({ type: "infolink-clip-got" }, e.origin);
+    save(e.data.payload);
+  });
+} else {
+  // The page cut this window off from itself; the clipper sends by form instead, into a window of its own.
+  say("Sending another way…", "This site keeps new windows apart from itself. This window will close.");
+  setTimeout(() => window.close(), 1500);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+/*
+  @name Soft Club
+  @description Gen X Soft Club, late-90s futurist: brushed aluminium, frosted glass, cool greys and steel blue, light Helvetica with wide tracking.
+  @swatch #E6E9E8 #1C2024 #8FA3A8 #4F6874
+
+  Terrestrial futurism rather than space-age: sterile surfaces softened by
+  organic light, minimal Helvetica, muted cool tones.
+*/
+:root {
+  --logo: url("/static/themes/logos/softclub.svg");
+  --ground: #E6E9E8;
+  --bone: #ECEFEE;
+  --paper: #F6F7F6;
+  --black: #1C2024;
+  --ink: #1C2024;
+  --ink-2: #4A5157;
+  --muted: #5B6369;
+  --line: #C2C9CB;
+  --hair: #D7DCDC;
+  --sage: #9AAB9E;
+  --moss: #5F7569;
+  --forest: #33424A;
+  --steel: #5B7684;
+  --pending: #6A6478;
+  --font: "Helvetica Neue", Helvetica, "Nimbus Sans", Arial, sans-serif;
+  --display-weight: 300;
+  --display-tracking: -.02em;
+  --r: 2px;
+  --pill: 20px;
+  --accent: #A9BEC4;
+  --text: #262B30;
+  --band-bg: linear-gradient(180deg, #E3E6E7 0%, #C8CDD0 55%, #BCC2C5 100%);
+  --band-ink: #1C2024;
+  --band-ink-2: #2E353A;
+  --band-line: rgba(28, 32, 36, .22);
+  --band-field: rgba(255, 255, 255, .55);
+  --band-muted: #5B6369;
+  --band-hover: rgba(255, 255, 255, .45);
+  --band-hover-line: rgba(28, 32, 36, .4);
+  --banner-bg: #D4DDE0;
+  --banner-ink: #1C2024;
+  --ground-image: radial-gradient(1100px 700px at 12% -12%, rgba(168, 192, 202, .55), transparent 62%),
+    radial-gradient(900px 650px at 108% 112%, rgba(150, 170, 152, .42), transparent 60%);
+  --grain: .12;
+  --view-bg: rgba(246, 247, 246, .5);
+  --panel-bg: rgba(246, 247, 246, .66);
+  --reader-bg: rgba(243, 245, 245, .74);
+  --modal-bg: rgba(244, 246, 246, .9);
+  --label: #6E777D;
+  --ring: rgba(79, 104, 116, .26);
+  --scroll-thumb: #A9B2B6;
+  --tile-bg: rgba(250, 251, 251, .62);
+  --tile-image: linear-gradient(180deg, rgba(255, 255, 255, .6), rgba(255, 255, 255, 0) 58%);
+  --tile-border: rgba(28, 32, 36, .24);
+  --tile-radius: 2px;
+  --tile-shadow: 0 10px 28px rgba(40, 52, 60, .08);
+  --tile-hover: #4F6874;
+  --center-bg: rgba(28, 32, 36, .9);
+  --center-image: linear-gradient(135deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, 0) 48%);
+  --center-ink: #F1F3F3;
+  --center-kick: #A3B6BC;
+  --center-sub: #B8C3C6;
+  --center-border: rgba(28, 32, 36, .9);
+  --center-shadow: 0 24px 50px rgba(28, 40, 48, .28);
+  --plus-bg: #BFD3D9;
+  --plus-ink: #1C2024;
+  --plus-hover: #D6E5E9;
+  --stretch-bg: rgba(214, 224, 227, .55);
+  --wave-bg: #1C2024;
+  --wave-fg: #A9C1C8;
+}
+
+/* frosted glass everywhere light falls */
+.tile { backdrop-filter: blur(10px); }
+.tile.center { backdrop-filter: blur(14px); }
+.brand { font-weight: 300; font-size: 17px; letter-spacing: .34em; text-transform: uppercase; }
+.band { box-shadow: inset 0 -1px 0 rgba(28, 32, 36, .18), inset 0 1px 0 rgba(255, 255, 255, .7); }
+.tile .name { font-weight: 500; letter-spacing: 0; }
+.tile.center .name { font-weight: 300; font-size: 22px; letter-spacing: -.01em; }
+.tile .kick, .k, .region-label { letter-spacing: .2em; }
+.view-tabs button { background: rgba(246, 247, 246, .6); backdrop-filter: blur(8px); }
+.view-tabs button[aria-selected="true"] { background: var(--ink); }
+.btn.dark { background: var(--ink); }
+.rd.image { background: #6F8571; } .rd.video { background: #5B7684; } .rd.audio { background: #8C8A7E; } .rd.web { background: #8E6A5A; }
+.counts { border-top-color: var(--ink-2); }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.band-row button.ws-btn { padding: 0 12px 3px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.rels li.rel-row .unlink { padding: 2.5px 7px 5.5px 7px; }
+.ts-ctl button { padding: 0 6px 3px 6px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1.5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

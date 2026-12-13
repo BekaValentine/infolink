@@ -1,0 +1,64 @@
+/*
+  @name Hazard Sign
+  @description Safety yellow and black warning signs with thick diagonal bands, diamond markers and teal accents.
+  @swatch #FFF22E #000000 #5CB8E0 #D7141A
+*/
+:root {
+  --logo: url("/static/themes/logos/hazard-sign.svg");
+  --scheme: light; --ground: #FFF22E; --bone: #FFF7A0; --paper: #FFF22E; --black: #000;
+  --ink: #000; --ink-2: #1A1A1A; --muted: #4A4510; --line: #000; --hair: #E0D420;
+  --sage: #000; --moss: #0B3E91; --forest: #0B3E91; --steel: #0B3E91; --rust: #D7141A; --camel: #000; --pending: #0B3E91;
+  --live: #0B3E91; --drift: #000; --gone: #D7141A;
+  --font: "Arial Rounded MT Bold", "Helvetica Rounded", "Arial Black", Arial, sans-serif; --font-display: "Arial Black", "Arial Rounded MT Bold", Arial, sans-serif;
+  --display-weight: 900; --display-tracking: -.01em; --r: 14px; --pill: 999px; --accent: #000; --text: #000;
+  --band-bg: #000; --band-ink: #FFF22E; --band-ink-2: #FFF7A0; --band-line: #FFF22E; --band-field: #1A1A1A;
+  --band-muted: #5CB8E0; --band-hover: #0F2A36; --band-hover-line: #5CB8E0;
+  /* thick black bands crossing the yellow at 45° */
+  --ground-image: none; --grain: 0;
+  --view-bg: transparent; --panel-bg: #FFF7A0; --reader-bg: #FFF22E; --modal-bg: #FFF22E;
+  --label: #000; --ring: rgba(0, 0, 0, .25); --scroll-thumb: #000;
+  --tile-bg: #FFF22E; --tile-image: none; --tile-border: #000; --tile-radius: 16px; --tile-shadow: none; --tile-hover: #D7141A;
+  --center-bg: #000; --center-image: none;
+  --center-ink: #FFF22E; --center-kick: #5CB8E0; --center-sub: #5CB8E0; --center-border: #000;
+  --center-shadow: inset 0 0 0 3px #5CB8E0, 0 0 0 6px #FFF22E, 0 0 0 12px #000;
+  --plus-bg: #5CB8E0; --plus-ink: #000; --plus-hover: #D7141A;
+  --stretch-bg: #FFF7A0; --wave-bg: #000; --wave-fg: #5CB8E0;
+  --rd-ink: #FFF; --k-note: #000; --k-image: #0B3E91; --k-video: #0B3E91; --k-audio: #D7141A; --k-web: #D7141A; --k-frame: #000;
+  --changed-bg: #FFE0A0; --changed-line: #D7141A; --del-bg: #FFC0B0; --ins-bg: #C8E6F4; --role-filter: none;
+}
+.tile { border-width: 4px !important; }
+.tile .kick i, .rels i { border-radius: 0 !important; transform: rotate(45deg); width: 9px; height: 9px; }
+.tile .name { font-weight: 900; }
+.tile.center .kick i { outline: 2px solid #5CB8E0; outline-offset: 2px; }
+.neighbourhood-stage svg.links line { stroke-width: 5px; stroke-linecap: round; }
+.brand { text-transform: uppercase; font-weight: 900; letter-spacing: .04em; }
+.btn, .view-tabs button, .actions button, .ghost-light { background: #000; border: 2px solid #000; color: #FFF22E; border-radius: 999px; font-weight: 800; }
+.band .btn, .band button { border-color: #FFF22E; }
+.btn:hover, .view-tabs button:hover, .actions button:hover { background: #000; color: #5CB8E0; border-color: #5CB8E0; }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #FFF22E; color: #000; border-color: #000; }
+.view-tabs button .rd, .view-tabs button[aria-selected="true"] .rd { background: #5CB8E0; color: #000; }
+.band .btn, .band button { color: #5CB8E0; }
+.band .actions button { color: #FFF22E; }
+.band .actions button:hover { color: #5CB8E0; }
+.search input { border-color: #5CB8E0 !important; }
+.view { border: 4px solid #000; border-radius: 22px;
+  background: linear-gradient(45deg, transparent 0 89%, #000 89% 92%, transparent 92%), linear-gradient(-45deg, transparent 0 7%, #000 7% 10%, transparent 10%), #FFF22E; }
+.modal-card, .pop, .tip { border: 4px solid #000; border-radius: 16px; }
+.reader { border-left: 6px solid #000; box-shadow: inset 3px 0 0 #5CB8E0; }
+/* the diagonal bands belong to the map; list views sit on plain yellow so text stays clear */
+.view:not(:has(.neighbourhood)) { background: #FFF22E; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 2px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.band-row button.ghost-light { padding: 0 15.5px 0 12.5px; }
+.bf-frames button { padding: 8.5px 10px 5.5px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.frames-list button { padding: 9px 10px 7px 10px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.idx-row span.rd { padding: 1px 0 1px 0; }
+.opts button.add-opt { padding: 6.5px 9px 5.5px 9px; }
+.qv .q-tabs button { padding: 10px 6px 8px 6px; }
+/* end of text centring */

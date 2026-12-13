@@ -1,0 +1,482 @@
+{
+  "i_gen": {
+    "id": "i_gen",
+    "frame": "generalization",
+    "roles": {
+      "General": [
+        {
+          "thought": "t_research",
+          "anchor": null
+        }
+      ],
+      "Specific": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-02-18T11:00:00Z",
+    "deleted": null,
+    "uses": 6
+  },
+  "i_gen2": {
+    "id": "i_gen2",
+    "frame": "generalization",
+    "roles": {
+      "General": [
+        {
+          "thought": "t_research",
+          "anchor": null
+        }
+      ],
+      "Specific": [
+        {
+          "thought": "t_notecards",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-01-14T11:00:00Z",
+    "deleted": null,
+    "uses": 2
+  },
+  "i_gen3": {
+    "id": "i_gen3",
+    "frame": "generalization",
+    "roles": {
+      "General": [
+        {
+          "thought": "t_research",
+          "anchor": null
+        }
+      ],
+      "Specific": [
+        {
+          "thought": "t_intermedia",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-01-15T11:00:00Z",
+    "deleted": null,
+    "uses": 1
+  },
+  "i_gen4": {
+    "id": "i_gen4",
+    "frame": "generalization",
+    "roles": {
+      "General": [
+        {
+          "thought": "t_research",
+          "anchor": null
+        }
+      ],
+      "Specific": [
+        {
+          "thought": "t_hypercard",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-01-16T11:00:00Z",
+    "deleted": null,
+    "uses": 3
+  },
+  "i_part1": {
+    "id": "i_part1",
+    "frame": "part_of",
+    "roles": {
+      "Whole": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ],
+      "Part": [
+        {
+          "thought": "t_http",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-03-10T11:00:00Z",
+    "deleted": null,
+    "uses": 3
+  },
+  "i_part2": {
+    "id": "i_part2",
+    "frame": "part_of",
+    "roles": {
+      "Whole": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ],
+      "Part": [
+        {
+          "thought": "t_html",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-03-10T11:01:00Z",
+    "deleted": null,
+    "uses": 2
+  },
+  "i_part3": {
+    "id": "i_part3",
+    "frame": "part_of",
+    "roles": {
+      "Whole": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ],
+      "Part": [
+        {
+          "thought": "t_url",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-03-10T11:02:00Z",
+    "deleted": null,
+    "uses": 1
+  },
+  "i_cause1": {
+    "id": "i_cause1",
+    "frame": "causation",
+    "roles": {
+      "Cause": [
+        {
+          "thought": "t_proposal",
+          "anchor": null
+        }
+      ],
+      "Effect": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-02-19T11:00:00Z",
+    "deleted": null,
+    "uses": 9
+  },
+  "i_prec": {
+    "id": "i_prec",
+    "frame": "precedence",
+    "roles": {
+      "Before": [
+        {
+          "thought": "t_enquire",
+          "anchor": null
+        }
+      ],
+      "After": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-02-20T11:00:00Z",
+    "deleted": null,
+    "uses": 0
+  },
+  "i_cause2": {
+    "id": "i_cause2",
+    "frame": "causation",
+    "roles": {
+      "Cause": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ],
+      "Effect": [
+        {
+          "thought": "t_mosaic",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-07-08T11:00:00Z",
+    "deleted": null,
+    "uses": 12
+  },
+  "i_cause3": {
+    "id": "i_cause3",
+    "frame": "causation",
+    "roles": {
+      "Cause": [
+        {
+          "thought": "t_webpaper",
+          "anchor": {
+            "type": "text",
+            "start": 374,
+            "end": 446,
+            "quote": "a target can move or vanish and nothing warns the pages that point at it"
+          }
+        }
+      ],
+      "Effect": [
+        {
+          "thought": "t_linkrot",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-05-15T11:00:00Z",
+    "deleted": null,
+    "uses": 4
+  },
+  "i_evid": {
+    "id": "i_evid",
+    "frame": "evidence",
+    "roles": {
+      "Evidence": [
+        {
+          "thought": "t_oneway",
+          "anchor": null
+        }
+      ],
+      "Claim": [
+        {
+          "thought": "t_webpaper",
+          "anchor": {
+            "type": "text",
+            "start": 241,
+            "end": 285,
+            "quote": "Anyone could publish and link without asking"
+          }
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-04-04T11:00:00Z",
+    "deleted": null,
+    "uses": 5
+  },
+  "i_obj": {
+    "id": "i_obj",
+    "frame": "objection",
+    "roles": {
+      "Objection": [
+        {
+          "thought": "t_spaghetti",
+          "anchor": null
+        }
+      ],
+      "Claim": [
+        {
+          "thought": "t_webpaper",
+          "anchor": {
+            "type": "text",
+            "start": 337,
+            "end": 372,
+            "quote": "That same choice is why links break"
+          }
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-04-04T11:30:00Z",
+    "deleted": null,
+    "uses": 3
+  },
+  "i_review": {
+    "id": "i_review",
+    "frame": "review",
+    "roles": {
+      "Reviewer": [
+        {
+          "thought": "t_frisse",
+          "anchor": null
+        }
+      ],
+      "Submission": [
+        {
+          "thought": "t_webpaper",
+          "anchor": {
+            "type": "text",
+            "start": 104,
+            "end": 129,
+            "quote": "The committee rejected it"
+          }
+        }
+      ],
+      "Venue": [
+        {
+          "thought": "t_ht91",
+          "anchor": null
+        }
+      ],
+      "Verdict": [
+        {
+          "thought": "t_verdict",
+          "anchor": null
+        }
+      ],
+      "Reason": [
+        {
+          "thought": "t_spaghetti",
+          "anchor": null
+        }
+      ],
+      "Review text": []
+    },
+    "provenance": "you",
+    "created": "2026-06-01T11:00:00Z",
+    "deleted": null,
+    "uses": 2
+  },
+  "i_mosaic_ev": {
+    "id": "i_mosaic_ev",
+    "frame": "evidence",
+    "roles": {
+      "Evidence": [
+        {
+          "thought": "t_mosaic",
+          "anchor": {
+            "type": "text",
+            "start": 82,
+            "end": 168,
+            "quote": "It showed images inline with text, which made the Web far easier for newcomers to use."
+          }
+        }
+      ],
+      "Claim": [
+        {
+          "thought": "t_oneway",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-07-08T11:30:00Z",
+    "deleted": null,
+    "uses": 1
+  },
+  "i_map": {
+    "id": "i_map",
+    "frame": "example",
+    "roles": {
+      "Concept": [
+        {
+          "thought": "t_research",
+          "anchor": null
+        }
+      ],
+      "Example": [
+        {
+          "thought": "t_map",
+          "anchor": {
+            "type": "region",
+            "x": 6,
+            "y": 50,
+            "w": 30,
+            "h": 22
+          }
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-08-02T11:00:00Z",
+    "deleted": null,
+    "uses": 1
+  },
+  "i_audio": {
+    "id": "i_audio",
+    "frame": "evidence",
+    "roles": {
+      "Evidence": [
+        {
+          "thought": "t_audio",
+          "anchor": {
+            "type": "time",
+            "start": 2.0,
+            "end": 4.5
+          }
+        }
+      ],
+      "Claim": [
+        {
+          "thought": "t_spaghetti",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-10-05T11:00:00Z",
+    "deleted": null,
+    "uses": 1
+  },
+  "i_video1": {
+    "id": "i_video1",
+    "frame": "evidence",
+    "roles": {
+      "Evidence": [
+        {
+          "thought": "t_video",
+          "anchor": {
+            "type": "time",
+            "start": 3.0,
+            "end": 7.0
+          }
+        }
+      ],
+      "Claim": [
+        {
+          "thought": "t_oneway",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-11-12T11:00:00Z",
+    "deleted": null,
+    "uses": 2
+  },
+  "i_video2": {
+    "id": "i_video2",
+    "frame": "objection",
+    "roles": {
+      "Objection": [
+        {
+          "thought": "t_video",
+          "anchor": {
+            "type": "time",
+            "start": 11.0,
+            "end": 14.0
+          }
+        }
+      ],
+      "Claim": [
+        {
+          "thought": "t_webpaper",
+          "anchor": null
+        }
+      ]
+    },
+    "provenance": "you",
+    "created": "2026-11-12T11:05:00Z",
+    "deleted": null,
+    "uses": 1
+  }
+}

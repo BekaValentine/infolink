@@ -1,0 +1,14 @@
+{
+  "t_mosaic": {
+    "captured": "2026-07-08T10:00:00Z",
+    "hash": null,
+    "checks": [],
+    "status": "unchecked",
+    "checked": null,
+    "archive": {
+      "url": "https://web.archive.org/web/2024/https://en.wikipedia.org/wiki/Mosaic_(web_browser)",
+      "timestamp": "2024",
+      "state": "archived"
+    }
+  }
+}

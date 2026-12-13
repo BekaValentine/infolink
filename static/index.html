@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infolink</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link id="theme-css" rel="stylesheet" href="/static/themes/leaf.css">
+</head>
+<body>
+<header class="band">
+  <div class="band-row">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Infolink</div>
+    <button id="ws-btn" class="ws-btn" data-act="workspaces" aria-haspopup="true" title="Workspace: switch, add or rename"><span class="ws-k">Workspace: </span><span class="ws-name">…</span><span aria-hidden="true">▾</span></button>
+    <span id="lock-chip" class="lock-chip" tabindex="0" data-tip="locked" hidden><svg class="lock-ic" viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M5 7.5V5a3 3 0 0 1 6 0v2.5" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="7" width="10" height="7.5" rx="1.6" fill="currentColor"/></svg>Locked</span>
+    <button id="back" class="ghost-light" disabled>← Back</button>
+    <div class="search">
+      <label class="sr" for="search">Search thoughts</label>
+      <input id="search" type="search" placeholder="Search thoughts" autocomplete="off">
+      <div id="search-results" class="search-results" hidden></div>
+    </div>
+    <nav class="actions" aria-label="Create and manage">
+      <button data-act="note">New note</button>
+      <button data-act="web">Capture page</button>
+      <button data-act="media">Add media</button>
+      <span class="sep" aria-hidden="true"></span>
+      <button data-act="frames">Frames</button>
+      <button data-act="theme">Theme</button>
+      <button data-act="guide">Guide</button>
+      <button data-act="export">Export</button>
+    </nav>
+  </div>
+</header>
+
+
+<main class="layout">
+  <section class="stage" aria-label="Map">
+    <div class="stage-top">
+      <div id="view-tabs" class="view-tabs" role="tablist" aria-label="Views"></div>
+    </div>
+    <div id="view" class="view"></div>
+  </section>
+  <div id="splitter" class="splitter" role="separator" aria-orientation="vertical" aria-label="Resize the reading pane" tabindex="0"></div>
+  <aside id="reader" class="reader" aria-label="Reading pane"></aside>
+</main>
+
+<div id="modal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true"></div></div>
+<div id="pop" class="pop" hidden></div>
+<button id="link-sel" class="link-sel" hidden>Link selection</button>
+<div id="toast" class="toast" hidden></div>
+<input id="file" type="file" accept="image/*,audio/*,video/*" hidden>
+<script src="/static/core.js"></script>
+<script src="/static/workspaces.js"></script>
+<script src="/static/relations.js"></script>
+<script src="/static/neighbourhood.js"></script>
+<script src="/static/lists.js"></script>
+<script src="/static/related.js"></script>
+<script src="/static/atlas.js"></script>
+<script src="/static/reader.js"></script>
+<script src="/static/dialogs.js"></script>
+<script src="/static/query.js"></script>
+<script src="/static/ui.js"></script>
+<script src="/static/events.js"></script>
+<script src="/static/main.js"></script>
+</body>
+</html>

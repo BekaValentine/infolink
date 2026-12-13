@@ -1,0 +1,131 @@
+/*
+  @name LCARS
+  @description Star Trek: The Next Generation's computer display: black screens, rounded elbow frames, pill buttons in orange, peach, lilac and periwinkle, tall condensed capitals.
+  @swatch #000000 #FF9C00 #CC99CC #9999FF
+
+  Fonts fall back from Antonio or Oswald to Arial Narrow if those aren't installed.
+*/
+:root {
+  --logo: url("/static/themes/logos/lcars.svg");
+  --scheme: dark;
+  --ground: #000000;
+  --bone: #120F1A;
+  --paper: #000000;
+  --black: #000000;
+  --ink: #FFCC99;
+  --ink-2: #FF9966;
+  --muted: #9999CC;
+  --line: #554466;
+  --hair: #2A2236;
+  --sage: #FFCC66;
+  --moss: #CC99CC;
+  --forest: #9999FF;
+  --steel: #9999FF;
+  --rust: #CC6666;
+  --camel: #FF9966;
+  --pending: #CC99CC;
+  --live: #99CC66;
+  --drift: #FFCC66;
+  --gone: #CC6666;
+  --font: Antonio, Oswald, "Arial Narrow", "Helvetica Neue Condensed", "Roboto Condensed", sans-serif;
+  --font-display: var(--font);
+  --display-weight: 600;
+  --display-tracking: .04em;
+  --r: 18px;
+  --pill: 999px;
+  --accent: #FF9C00;
+  --text: #FFDDBB;
+  --band-bg: #000000;
+  --band-ink: #FFCC99;
+  --band-ink-2: #FFCC99;
+  --band-line: #554466;
+  --band-field: #120F1A;
+  --band-muted: #9999CC;
+  --band-hover: #1E1828;
+  --band-hover-line: #FF9C00;
+  --ground-image: none;
+  --grain: 0;
+  --view-bg: #000000;
+  --panel-bg: #000000;
+  --reader-bg: #000000;
+  --modal-bg: #000000;
+  --label: #9999CC;
+  --ring: #2A2236;
+  --scroll-thumb: #CC99CC;
+  --tile-bg: #000000;
+  --tile-image: linear-gradient(90deg, #FF9966 0 12px, transparent 12px);
+  --tile-border: #9999FF;
+  --tile-radius: 22px;
+  --tile-shadow: none;
+  --tile-hover: #FF9C00;
+  --center-bg: #FF9C00;
+  --center-image: linear-gradient(90deg, #CC99CC 0 16px, #000 16px 22px, transparent 22px);
+  --center-ink: #000000;
+  --center-kick: rgba(0, 0, 0, .72);
+  --center-sub: rgba(0, 0, 0, .78);
+  --center-border: #FF9C00;
+  --center-shadow: none;
+  --plus-bg: #FFCC66;
+  --plus-ink: #000000;
+  --plus-hover: #FFE099;
+  --stretch-bg: #120F1A;
+  --wave-bg: #000000;
+  --wave-fg: #FF9C00;
+  --rd-ink: #000000;
+  --k-note: #FFCC99;
+  --k-image: #99CC66;
+  --k-video: #9999FF;
+  --k-audio: #FFCC66;
+  --k-web: #FF9966;
+  --k-frame: #CC99CC;
+  --changed-bg: #2A1E0A;
+  --changed-line: #FF9C00;
+  --del-bg: #2E1414;
+  --ins-bg: #18240F;
+  --role-filter: brightness(1.8) saturate(1.2);
+}
+
+/* the elbow: a frame bar runs down the left and along the bottom of the header */
+.band { border-left: 128px solid #FF9C00; border-bottom: 10px solid #FF9C00; border-bottom-left-radius: 46px; }
+.band-row { padding-left: 16px; }
+.brand { text-transform: uppercase; letter-spacing: .12em; font-size: 26px; color: #FF9C00; }
+.actions button, .ghost-light { border: 0; color: #000; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; padding: 0 16px; justify-content: flex-end; }
+.actions button:nth-child(5n+1) { background: #FF9966; } .actions button:nth-child(5n+2) { background: #CC99CC; }
+.actions button:nth-child(5n+3) { background: #9999FF; } .actions button:nth-child(5n+4) { background: #FFCC66; } .actions button:nth-child(5n) { background: #CC6666; }
+.actions button:hover { filter: brightness(1.15); background-color: inherit; }
+.actions .sep { display: none; }
+.ghost-light { background: #CC99CC; }
+.search input { border-radius: 999px; border-color: #554466; }
+.view { border: 0; border-left: 20px solid #CC99CC; border-top: 12px solid #CC99CC; border-top-left-radius: 40px; border-radius: 40px 0 0 0; }
+.view-tabs button { border: 0; background: #9999FF; color: #000; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+.view-tabs button .rd { background: #000; color: #9999FF; }
+.view-tabs button[aria-selected="true"] { background: #FF9C00; color: #000; }
+.view-tabs button[aria-selected="true"] .rd { background: #000; color: #FF9C00; }
+.btn { border: 0; background: #CC99CC; color: #000; text-transform: uppercase; letter-spacing: .05em; font-weight: 600; }
+.btn.dark { background: #FF9C00; color: #000; }
+.tile { border-width: 2px; }
+.tile-main { padding-left: 22px; }
+.tile.gap { padding-left: 22px; }
+.tile .name, .tile.center .name { text-transform: uppercase; letter-spacing: .04em; }
+.tile.center { padding-left: 34px; border-radius: 0 34px 34px 0; }
+.r-title, .view-title, .modal-card h2 { text-transform: uppercase; color: #FF9C00; }
+.k, .region-label, .tile .kick { letter-spacing: .12em; }
+.counts { border-top: 8px solid #CC99CC; border-radius: 0 0 0 0; }
+.counts b { color: #FF9C00; }
+.splitter::after { width: 6px; left: 1px; background: #9999FF; border-radius: 3px; }
+.modal-card, .pop, .tip { border: 0; border-left: 14px solid #FF9C00; border-radius: 24px 0 0 24px; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 2px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.band-row button.ghost-light { padding: 0 17px 0 15px; }
+.bf-frames button { padding: 8.5px 10px 5.5px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.frames-list button { padding: 9px 10px 7px 10px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.idx-row span.rd { padding: 1px 0 1px 0; }
+.opts button.add-opt { padding: 6.5px 9px 5.5px 9px; }
+.qv .q-tabs button { padding: 10px 6px 8px 6px; }
+/* end of text centring */

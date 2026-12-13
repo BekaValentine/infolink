@@ -1,0 +1,101 @@
+/*
+  @name Solarized Light
+  @description Ethan Schoonover's precision palette: cream base tones with yellow, orange, red, magenta, violet, blue, cyan and green accents.
+  @swatch #FDF6E3 #073642 #268BD2 #B58900
+*/
+:root {
+  --logo: url("/static/themes/logos/solarized-light.svg");
+  --ground: #FDF6E3;
+  --bone: #EEE8D5;
+  --paper: #FFFBF0;
+  --black: #002B36;
+  --ink: #073642;
+  --ink-2: #586E75;
+  --muted: #5F747C;
+  --line: #D6CFBA;
+  --hair: #E6DFCB;
+  --sage: #859900;
+  --moss: #859900;
+  --forest: #2AA198;
+  --steel: #268BD2;
+  --rust: #CB4B16;
+  --camel: #B58900;
+  --pending: #6C71C4;
+  --live: #859900;
+  --drift: #B58900;
+  --gone: #DC322F;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Consolas, monospace;
+  --display-weight: 700;
+  --display-tracking: -.02em;
+  --r: 4px;
+  --pill: 6px;
+  --accent: #2AA198;
+  --text: #073642;
+  --band-bg: #073642;
+  --band-ink: #EEE8D5;
+  --band-ink-2: #D5CFBD;
+  --band-line: #2C4F57;
+  --band-field: #002B36;
+  --band-muted: #93A1A1;
+  --band-hover: #0E4A57;
+  --band-hover-line: #2AA198;
+  --banner-bg: #EEE8D5;
+  --banner-ink: #073642;
+  --ground-image: none;
+  --grain: 0;
+  --view-bg: rgba(238, 232, 213, .45);
+  --panel-bg: #FFFBF0;
+  --reader-bg: #FFFBF0;
+  --modal-bg: #FDF6E3;
+  --label: #7E8F95;
+  --ring: #E2DBC6;
+  --scroll-thumb: #93A1A1;
+  --tile-bg: #FFFBF0;
+  --tile-image: none;
+  --tile-border: #93A1A1;
+  --tile-radius: 4px;
+  --tile-shadow: 0 1px 0 rgba(0, 43, 54, .05);
+  --tile-hover: #268BD2;
+  --center-bg: #073642;
+  --center-image: none;
+  --center-ink: #FDF6E3;
+  --center-kick: #93A1A1;
+  --center-sub: #A9B5B3;
+  --center-border: #073642;
+  --center-shadow: 0 16px 36px rgba(0, 43, 54, .22);
+  --plus-bg: #B58900;
+  --plus-ink: #002B36;
+  --plus-hover: #CB9F1C;
+  --stretch-bg: #EEE8D5;
+  --wave-bg: #002B36;
+  --wave-fg: #2AA198;
+  --rd-ink: #FDF6E3;
+  --k-note: #073642;
+  --k-image: #859900;
+  --k-video: #268BD2;
+  --k-audio: #B58900;
+  --k-web: #CB4B16;
+  --k-frame: #6C71C4;
+}
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #268BD2; color: #FDF6E3; border-color: #268BD2; }
+.view-tabs button[aria-selected="true"] .rd { background: #FDF6E3; color: #268BD2; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.band-row button.ws-btn { padding: 0 12px 3px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.rels li.rel-row .unlink { padding: 2.5px 7px 5.5px 7px; }
+.ts-ctl button { padding: 0 6px 3px 6px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1.5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

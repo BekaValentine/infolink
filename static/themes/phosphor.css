@@ -1,0 +1,62 @@
+/*
+  @name Phosphor
+  @description Green phosphor terminal with scan lines.
+  @swatch #020A04 #7CFF8A #1E4A26 #D8FFD8
+*/
+:root {
+  --logo: url("/static/themes/logos/phosphor.svg");
+  --scheme: dark; --ground: #020A04; --bone: #08180C; --paper: #041008; --black: #000;
+  --ink: #C8FFD0; --ink-2: #8CF09A; --muted: #5FA66A; --line: #1E4A26; --hair: #0F2A15;
+  --sage: #7CFF8A; --moss: #7CFF8A; --forest: #3FCF5A; --steel: #7CFF8A; --rust: #FF7A5A; --camel: #E8E070; --pending: #9AD8FF;
+  --live: #7CFF8A; --drift: #E8E070; --gone: #FF7A5A;
+  --font: "Lucida Console", Consolas, "Courier New", monospace; --font-display: var(--font);
+  --display-weight: 700; --display-tracking: .04em; --r: 0; --pill: 0; --accent: #7CFF8A; --text: #B8F8C0;
+  --band-bg: #000; --band-ink: #7CFF8A; --band-ink-2: #8CF09A; --band-line: #1E4A26; --band-field: #020A04;
+  --band-muted: #4F8C5A; --band-hover: #0A2410; --band-hover-line: #7CFF8A;
+  --ground-image: repeating-linear-gradient(0deg, rgba(124, 255, 138, .05) 0 1px, transparent 1px 3px),
+    radial-gradient(1000px 700px at 50% 40%, rgba(60, 200, 90, .12), transparent 70%); --grain: 0;
+  --view-bg: rgba(2, 10, 4, .65); --panel-bg: #041008; --reader-bg: #030C06; --modal-bg: #041008;
+  --label: #5FA66A; --ring: rgba(124, 255, 138, .15); --scroll-thumb: #1E4A26;
+  --tile-bg: #041008; --tile-image: none; --tile-border: #2A6A36; --tile-radius: 0; --tile-shadow: 0 0 10px rgba(124, 255, 138, .08);
+  --tile-hover: #7CFF8A;
+  --center-bg: #0A2410; --center-image: none; --center-ink: #D8FFD8; --center-kick: #7CFF8A; --center-sub: #8CF09A;
+  --center-border: #7CFF8A; --center-shadow: 0 0 22px rgba(124, 255, 138, .25);
+  --plus-bg: #7CFF8A; --plus-ink: #000; --plus-hover: #B0FFB8;
+  --stretch-bg: #08180C; --wave-bg: #000; --wave-fg: #7CFF8A;
+  --rd-ink: #000; --k-note: #C8FFD0; --k-image: #7CFF8A; --k-video: #9AD8FF; --k-audio: #E8E070; --k-web: #FF7A5A; --k-frame: #C0A0FF;
+  --changed-bg: #1E1E08; --changed-line: #5A5A20; --del-bg: #2A0E08; --ins-bg: #0A2410; --role-filter: brightness(1.9) saturate(1.2);
+}
+.tile .name, .textbody, .r-title { text-shadow: 0 0 6px rgba(124, 255, 138, .35); }
+.brand { text-transform: uppercase; letter-spacing: .2em; }
+.btn, .view-tabs button, .actions button, .ghost-light { background: transparent; border: 1px solid #2A6A36; color: #7CFF8A; text-transform: uppercase; }
+.btn:hover, .view-tabs button:hover, .actions button:hover { background: #0A2410; border-color: #7CFF8A; }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #7CFF8A; color: #000; border-color: #7CFF8A; }
+.view-tabs button[aria-selected="true"] .rd { background: #000; color: #7CFF8A; }
+.tile .kick, .k, .region-label { text-transform: uppercase; }
+.r-title::after { content: "_"; animation: dv-blink 1s steps(1) infinite; }
+@keyframes dv-blink { 50% { opacity: 0; } }
+.view { border-color: #1E4A26; border-radius: 0; }
+.modal-card, .pop, .tip { border-radius: 0; border: 1px solid #7CFF8A; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .opts button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 4px 13px 0 13px; }
+#view-tabs span.rd, .name span.rd { padding: 3px 0 0 0; }
+.ac-close span.rd, .r-kick span.rd, .tlv-card span.rd { padding: 2.5px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 2.5px 14px 0 14px; }
+.bf-frames button { padding: 9px 10px 5px 10px; }
+.bf-roles span.chip { padding: 3px 9px 1px 9px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 3.5px 0 0 0; }
+.frames-list button { padding: 9.5px 10px 6.5px 10px; }
+.gz-also button.gz-tag { padding: 3px 8px 1px 8px; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 3px 7px 0 7px; }
+.idx-row span.rd { padding: 2px 0 0 0; }
+.isl-ctl button, .ts-ctl button { padding: 2.5px 6px 0 6px; }
+.opts button.add-opt { padding: 7.5px 9px 4.5px 9px; }
+.qv .q-tabs button { padding: 11px 6px 7px 6px; }
+.slot button.fill { padding: 4px 12px 2px 12px; }
+.view-tabs button { padding: 2.5px 8px 0 5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

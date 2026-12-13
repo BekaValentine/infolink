@@ -1,0 +1,448 @@
+{
+  "t_research": {
+    "id": "t_research",
+    "kind": "note",
+    "title": "Hypertext research, 1987–91",
+    "body": "The ACM Hypertext conferences from 1987 gathered systems like NoteCards, Intermedia, KMS and HyperCard. Most assumed links should be two-way and managed.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-01-12T10:00:00Z",
+    "updated": "2026-01-12T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-01-12T10:00:00Z",
+        "title": "Hypertext research, 1987–91",
+        "body": "The ACM Hypertext conferences from 1987 gathered systems like NoteCards, Intermedia, KMS and HyperCard. Most assumed links should be two-way and managed.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_enquire": {
+    "id": "t_enquire",
+    "kind": "note",
+    "title": "ENQUIRE (1980)",
+    "body": "Berners-Lee's personal linked notebook at CERN, written during a 1980 consultancy.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-01-20T10:00:00Z",
+    "updated": "2026-01-20T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-01-20T10:00:00Z",
+        "title": "ENQUIRE (1980)",
+        "body": "Berners-Lee's personal linked notebook at CERN, written during a 1980 consultancy.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_proposal": {
+    "id": "t_proposal",
+    "kind": "note",
+    "title": "The 1989 CERN proposal",
+    "body": "Berners-Lee's March 1989 proposal for managing CERN's scattered knowledge. His manager annotated it “Vague, but exciting.”",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-02-03T10:00:00Z",
+    "updated": "2026-02-03T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-02-03T10:00:00Z",
+        "title": "The 1989 CERN proposal",
+        "body": "Berners-Lee's March 1989 proposal for managing CERN's scattered knowledge. His manager annotated it “Vague, but exciting.”",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_webpaper": {
+    "id": "t_webpaper",
+    "kind": "note",
+    "title": "The Web paper (1991)",
+    "body": "Tim Berners-Lee and Robert Cailliau sent a paper on the World Wide Web to Hypertext ’91 in San Antonio. The committee rejected it, so the pair showed the system at a demo table instead.\n\nThe design kept only one-way links embedded in pages. Anyone could publish and link without asking, and no central database had to approve anything.\n\nThat same choice is why links break: a target can move or vanish and nothing warns the pages that point at it.\n\n[[The 1989 CERN proposal]]\n\n{{transclude:t_designnotes|The design traded link integrity for scale.}}",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-02-18T09:00:00Z",
+    "updated": "2026-02-18T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-02-18T09:00:00Z",
+        "title": "Web paper",
+        "body": "Notes to come on the 1991 Web paper.",
+        "zone": "vault"
+      },
+      {
+        "at": "2026-02-18T10:00:00Z",
+        "title": "The Web paper (1991)",
+        "body": "Tim Berners-Lee and Robert Cailliau sent a paper on the World Wide Web to Hypertext ’91 in San Antonio. The committee rejected it, so the pair showed the system at a demo table instead.\n\nThe design kept only one-way links embedded in pages. Anyone could publish and link without asking, and no central database had to approve anything.\n\nThat same choice is why links break: a target can move or vanish and nothing warns the pages that point at it.\n\n[[The 1989 CERN proposal]]\n\n{{transclude:t_designnotes|The design traded link integrity for scale.}}",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_designnotes": {
+    "id": "t_designnotes",
+    "kind": "note",
+    "title": "Web design notes",
+    "body": "Notes on the Web's design choices.\n\nThe design traded link integrity for scale. One-way links, no central link database, and an error page instead of a guarantee.\n\nRicher systems such as Intermedia, Microcosm and Hyper-G kept links in a separate store, which let them promise more but tied them to a shared service.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-03-02T10:00:00Z",
+    "updated": "2026-03-02T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-03-02T10:00:00Z",
+        "title": "Web design notes",
+        "body": "Notes on the Web's design choices.\n\nThe design traded link integrity for scale. One-way links, no central link database, and an error page instead of a guarantee.\n\nRicher systems such as Intermedia, Microcosm and Hyper-G kept links in a separate store, which let them promise more but tied them to a shared service.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_http": {
+    "id": "t_http",
+    "kind": "note",
+    "title": "HTTP",
+    "body": "The Web's request and response protocol.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-03-10T10:00:00Z",
+    "updated": "2026-03-10T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-03-10T10:00:00Z",
+        "title": "HTTP",
+        "body": "The Web's request and response protocol.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_html": {
+    "id": "t_html",
+    "kind": "note",
+    "title": "HTML",
+    "body": "The Web's markup language, with links embedded as anchor elements.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-03-10T10:05:00Z",
+    "updated": "2026-03-10T10:05:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-03-10T10:05:00Z",
+        "title": "HTML",
+        "body": "The Web's markup language, with links embedded as anchor elements.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_url": {
+    "id": "t_url",
+    "kind": "note",
+    "title": "URL",
+    "body": "The Web's address for a resource. Anyone can mint one.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-03-10T10:10:00Z",
+    "updated": "2026-03-10T10:10:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-03-10T10:10:00Z",
+        "title": "URL",
+        "body": "The Web's address for a resource. Anyone can mint one.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_oneway": {
+    "id": "t_oneway",
+    "kind": "note",
+    "title": "One-way links let anyone publish",
+    "body": "Because a link needs nothing from its target, no one has to ask permission to link.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-04-04T10:00:00Z",
+    "updated": "2026-04-04T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-04-04T10:00:00Z",
+        "title": "One-way links let anyone publish",
+        "body": "Because a link needs nothing from its target, no one has to ask permission to link.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_spaghetti": {
+    "id": "t_spaghetti",
+    "kind": "note",
+    "title": "Links that can break are spaghetti",
+    "body": "A 1991 reviewer's view: a system whose links can break is like a program full of gotos.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-04-04T10:30:00Z",
+    "updated": "2026-04-04T10:30:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-04-04T10:30:00Z",
+        "title": "Links that can break are spaghetti",
+        "body": "A 1991 reviewer's view: a system whose links can break is like a program full of gotos.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_linkrot": {
+    "id": "t_linkrot",
+    "kind": "note",
+    "title": "Link rot",
+    "body": "Links that no longer resolve. A 2024 Pew Research Center study found 38% of pages from 2013 were gone a decade later.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-05-15T10:00:00Z",
+    "updated": "2026-05-15T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-05-15T10:00:00Z",
+        "title": "Link rot",
+        "body": "Links that no longer resolve. A 2024 Pew Research Center study found 38% of pages from 2013 were gone a decade later.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_frisse": {
+    "id": "t_frisse",
+    "kind": "note",
+    "title": "Mark Frisse",
+    "body": "A reviewer at Hypertext ’91.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-06-01T10:00:00Z",
+    "updated": "2026-06-01T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-06-01T10:00:00Z",
+        "title": "Mark Frisse",
+        "body": "A reviewer at Hypertext ’91.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_ht91": {
+    "id": "t_ht91",
+    "kind": "note",
+    "title": "Hypertext ’91",
+    "body": "The third ACM Hypertext conference, San Antonio, December 1991.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-06-01T10:10:00Z",
+    "updated": "2026-06-01T10:10:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-06-01T10:10:00Z",
+        "title": "Hypertext ’91",
+        "body": "The third ACM Hypertext conference, San Antonio, December 1991.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_verdict": {
+    "id": "t_verdict",
+    "kind": "note",
+    "title": "Rejected; shown at a demo table",
+    "body": "The paper was not accepted; Berners-Lee and Cailliau demonstrated the Web at a table instead.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-06-01T10:20:00Z",
+    "updated": "2026-06-01T10:20:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-06-01T10:20:00Z",
+        "title": "Rejected; shown at a demo table",
+        "body": "The paper was not accepted; Berners-Lee and Cailliau demonstrated the Web at a table instead.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_mosaic": {
+    "id": "t_mosaic",
+    "kind": "web",
+    "title": "NCSA Mosaic",
+    "body": "My notes on this page. NCSA Mosaic was a graphical web browser released in 1993.\n\nIt showed images inline with text, which made the Web far easier for newcomers to use.\n\nIts popularity helped the Web overtake Gopher and other systems for sharing information on the Internet.",
+    "zone": "frontier",
+    "media": null,
+    "url": "https://en.wikipedia.org/wiki/Mosaic_(web_browser)",
+    "created": "2026-07-08T10:00:00Z",
+    "updated": "2026-07-08T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-07-08T10:00:00Z",
+        "title": "NCSA Mosaic",
+        "body": "My notes on this page. NCSA Mosaic was a graphical web browser released in 1993.\n\nIt showed images inline with text, which made the Web far easier for newcomers to use.\n\nIts popularity helped the Web overtake Gopher and other systems for sharing information on the Internet.",
+        "zone": "frontier"
+      }
+    ]
+  },
+  "t_notecards": {
+    "id": "t_notecards",
+    "kind": "note",
+    "title": "NoteCards (about 1985)",
+    "body": "Xerox PARC's hypertext system with typed links and browser cards that showed the link structure.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-01-14T10:00:00Z",
+    "updated": "2026-01-14T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-01-14T10:00:00Z",
+        "title": "NoteCards (about 1985)",
+        "body": "Xerox PARC's hypertext system with typed links and browser cards that showed the link structure.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_intermedia": {
+    "id": "t_intermedia",
+    "kind": "note",
+    "title": "Intermedia (1985)",
+    "body": "Brown University's system. It kept links in a separate database, so every link was two-way.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-01-15T10:00:00Z",
+    "updated": "2026-01-15T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-01-15T10:00:00Z",
+        "title": "Intermedia (1985)",
+        "body": "Brown University's system. It kept links in a separate database, so every link was two-way.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_hypercard": {
+    "id": "t_hypercard",
+    "kind": "note",
+    "title": "HyperCard (1987)",
+    "body": "Bill Atkinson's stack-and-card tool, free with every Mac. Single-user and offline.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-01-16T10:00:00Z",
+    "updated": "2026-01-16T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-01-16T10:00:00Z",
+        "title": "HyperCard (1987)",
+        "body": "Bill Atkinson's stack-and-card tool, free with every Mac. Single-user and offline.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_gopher": {
+    "id": "t_gopher",
+    "kind": "note",
+    "title": "Gopher (1991)",
+    "body": "A menu-based Internet information system from the University of Minnesota.",
+    "zone": "vault",
+    "media": null,
+    "url": null,
+    "created": "2026-09-21T10:00:00Z",
+    "updated": "2026-09-21T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-09-21T10:00:00Z",
+        "title": "Gopher (1991)",
+        "body": "A menu-based Internet information system from the University of Minnesota.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_map": {
+    "id": "t_map",
+    "kind": "image",
+    "title": "Map of early hypertext systems",
+    "body": "A sketch map: research systems on the left, personal-computer tools in the middle, the Web on the right.",
+    "zone": "vault",
+    "media": "early-hypertext-map.svg",
+    "url": null,
+    "created": "2026-08-02T10:00:00Z",
+    "updated": "2026-08-02T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-08-02T10:00:00Z",
+        "title": "Map of early hypertext systems",
+        "body": "A sketch map: research systems on the left, personal-computer tools in the middle, the Web on the right.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_audio": {
+    "id": "t_audio",
+    "kind": "audio",
+    "title": "Interview excerpt (demo audio)",
+    "body": "A placeholder recording for trying out waveform anchors and speaker lanes.",
+    "zone": "vault",
+    "media": "interview-tone.wav",
+    "url": null,
+    "created": "2026-10-05T10:00:00Z",
+    "updated": "2026-10-05T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-10-05T10:00:00Z",
+        "title": "Interview excerpt (demo audio)",
+        "body": "A placeholder recording for trying out waveform anchors and speaker lanes.",
+        "zone": "vault"
+      }
+    ]
+  },
+  "t_video": {
+    "id": "t_video",
+    "kind": "video",
+    "title": "Lecture clip (demo video)",
+    "body": "A placeholder clip for trying out the film strip and role lanes.",
+    "zone": "vault",
+    "media": "demo-clip.mp4",
+    "url": null,
+    "created": "2026-11-12T10:00:00Z",
+    "updated": "2026-11-12T10:00:00Z",
+    "deleted": null,
+    "versions": [
+      {
+        "at": "2026-11-12T10:00:00Z",
+        "title": "Lecture clip (demo video)",
+        "body": "A placeholder clip for trying out the film strip and role lanes.",
+        "zone": "vault"
+      }
+    ]
+  }
+}

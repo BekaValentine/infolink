@@ -1,0 +1,60 @@
+/*
+  @name Halftone Clash
+  @description Clashing magenta, yellow and cyan on black, with halftone dots and offset colour shadows.
+  @swatch #000000 #FF1E8C #FFE600 #00E5FF
+*/
+:root {
+  --logo: url("/static/themes/logos/halftone-clash.svg");
+  --scheme: dark; --ground: #000; --bone: #111; --paper: #000; --black: #000;
+  --ink: #FFFFFF; --ink-2: #FFE600; --muted: #B0A8C0; --line: #3A2A40; --hair: #1E1624;
+  --sage: #FFE600; --moss: #00E5FF; --forest: #00E5FF; --steel: #00E5FF; --rust: #FF1E8C; --camel: #FFE600; --pending: #B266FF;
+  --live: #00E5FF; --drift: #FFE600; --gone: #FF1E8C;
+  --font: "Courier New", Courier, monospace; --font-display: Impact, "Arial Black", "Helvetica Neue", sans-serif;
+  --display-weight: 400; --display-tracking: .03em; --r: 0; --pill: 0; --accent: #FFE600; --text: #F4F4F4;
+  --band-bg: #000; --band-ink: #FFF; --band-ink-2: #FFE600; --band-line: #FF1E8C; --band-field: #111;
+  --band-muted: #A098B0; --band-hover: #FF1E8C; --band-hover-line: #FFE600;
+  --ground-image: radial-gradient(rgba(255, 30, 140, .35) 1.2px, transparent 1.6px) 0 0 / 14px 14px,
+    radial-gradient(rgba(0, 229, 255, .25) 1.2px, transparent 1.6px) 7px 7px / 14px 14px; --grain: 0;
+  --view-bg: rgba(0, 0, 0, .7); --panel-bg: #000; --reader-bg: #050505; --modal-bg: #000;
+  --label: #FFE600; --ring: rgba(255, 30, 140, .4); --scroll-thumb: #FF1E8C;
+  --tile-bg: #000; --tile-image: none; --tile-border: #FFE600; --tile-radius: 0; --tile-shadow: 4px 4px 0 #FF1E8C; --tile-hover: #00E5FF;
+  --center-bg: #FF1E8C; --center-image: none; --center-ink: #000; --center-kick: #000; --center-sub: #000;
+  --center-border: #000; --center-shadow: 6px 6px 0 #00E5FF, 12px 12px 0 #FFE600;
+  --plus-bg: #00E5FF; --plus-ink: #000; --plus-hover: #FFE600;
+  --stretch-bg: #111; --wave-bg: #000; --wave-fg: #FF1E8C;
+  --rd-ink: #000; --k-note: #FFFFFF; --k-image: #FFE600; --k-video: #00E5FF; --k-audio: #FF8A00; --k-web: #FF1E8C; --k-frame: #B266FF;
+  --changed-bg: #222000; --changed-line: #FFE600; --del-bg: #2A0016; --ins-bg: #002A2E; --role-filter: brightness(2) saturate(2.4);
+}
+.brand, .r-title, .view-title, .modal-card h2, .tile.center .name { text-transform: uppercase; text-shadow: 2px -2px 0 #00E5FF, -2px 2px 0 #FF1E8C; }
+.brand { font-family: var(--font-display); font-size: 26px; letter-spacing: .06em; }
+.tile.center .name { text-shadow: 2px -2px 0 #FFF; font-family: var(--font-display); font-size: 24px; }
+.tile .kick, .k, .region-label { text-transform: uppercase; color: #FFE600; }
+.btn, .view-tabs button, .actions button, .ghost-light { background: #000; border: 2px solid #FFF; color: #FFF; text-transform: uppercase; font-weight: 700; }
+.btn:hover, .view-tabs button:hover, .actions button:hover { background: #FFE600; color: #000; border-color: #FFE600; }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #FF1E8C; color: #000; border-color: #FF1E8C; box-shadow: 3px 3px 0 #00E5FF; }
+.view-tabs button[aria-selected="true"] .rd { background: #000; color: #FF1E8C; }
+.view { border: 2px solid #FFF; border-radius: 0; }
+.modal-card, .pop, .tip { border-radius: 0; border: 2px solid #FFE600; box-shadow: 6px 6px 0 #FF1E8C; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .opts button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 4px 13px 0 13px; }
+#view-tabs span.rd, .name span.rd { padding: 3px 0 0 0; }
+.ac-close span.rd, .r-kick span.rd, .tlv-card span.rd { padding: 2.5px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 2.5px 14px 0 14px; }
+.bf-frames button { padding: 9px 10px 5px 10px; }
+.bf-roles span.chip { padding: 3px 9px 1px 9px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 3.5px 0 0 0; }
+.frames-list button { padding: 9.5px 10px 6.5px 10px; }
+.gz-also button.gz-tag { padding: 3px 8px 1px 8px; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 3px 7px 0 7px; }
+.idx-row span.rd { padding: 2px 0 0 0; }
+.isl-ctl button, .ts-ctl button { padding: 2.5px 6px 0 6px; }
+.opts button.add-opt { padding: 7.5px 9px 4.5px 9px; }
+.qv .q-tabs button { padding: 11px 6px 7px 6px; }
+.slot button.fill { padding: 4px 12px 2px 12px; }
+.view-tabs button { padding: 2.5px 8px 0 5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

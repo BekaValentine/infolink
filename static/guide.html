@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infolink user guide</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link id="theme-css" rel="stylesheet" href="/static/themes/leaf.css">
+</head>
+<body class="guide-page">
+<header class="band">
+  <div class="band-row">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Infolink</div>
+    <span class="guide-label">User guide</span>
+    <nav class="actions"><a class="btn guide-back" href="/">Open Infolink</a></nav>
+  </div>
+</header>
+<div class="guide">
+<nav class="guide-toc" aria-label="Contents">
+  <div class="k">Contents</div>
+  <a href="#idea">The idea</a>
+  <a href="#start">Getting started</a>
+  <a href="#map">Reading the map</a>
+  <a href="#moving">Moving around</a>
+  <a href="#adding">Adding thoughts</a>
+  <a href="#maybe">Maybe related</a>
+  <a href="#linking">Linking</a>
+  <a href="#writing">Writing notes</a>
+  <a href="#web">Web pages</a>
+  <a href="#clipper">Clipping from the web</a>
+  <a href="#views">Views</a>
+  <a href="#query">Query</a>
+  <a href="#frames">Frames</a>
+  <a href="#history">Versions, deleting, exporting</a>
+  <a href="#workspaces">Workspaces</a>
+  <a href="#looks">Themes and layout</a>
+  <a href="#data">Your data</a>
+  <a href="#try">A short walkthrough</a>
+  <a href="#keys">Keys and small things</a>
+</nav>
+<main class="guide-body">
+
+<h1>Using Infolink</h1>
+<p class="lede">Infolink is a place to keep what you know and how it fits together. You collect thoughts (notes, images, audio, video and web pages) and connect them with relationships that say exactly how they are related.</p>
+
+<section id="idea">
+<h2>The idea</h2>
+<p>Most note tools join two notes with a plain link, which tells you they are connected but not how. Infolink uses <b>frames</b> instead. A frame is a small scene with named parts, called <b>roles</b>. In a Causation frame, one thought plays the Cause and another the Effect. In a Review frame, there is a Reviewer, a Submission, a Venue, a Verdict and a Reason. Each thought you add to a frame takes one role.</p>
+<p>Because every role has a name, Infolink can describe a relationship from either side ("this is the cause of…", "this was caused by…"), lay thoughts out by what they are to each other, and point out roles that nobody has filled yet.</p>
+<p>Every thought lives in one of two <b>zones</b>:</p>
+<ul>
+  <li><b>Vault</b>: thoughts you have accepted as your own. They have solid borders.</li>
+  <li><b>Frontier</b>: web pages you have captured but don't control. They can change or vanish, so they have dashed borders.</li>
+</ul>
+</section>
+
+<section id="start">
+<h2>Getting started</h2>
+<p>Run <code>python3 server.py</code> in the Infolink folder, then open <a href="/">http://127.0.0.1:8765</a> in your browser. Infolink needs Python 3.9 or newer and nothing else.</p>
+<p>The first time it starts, Infolink makes a workspace holding an example web about the history of hypertext, so there is something to explore. Wander around it, then add your own thoughts alongside, or reset it when you are ready to start fresh (see <a href="#data">Your data</a>).</p>
+<p>The screen has three parts: the header, with search and the buttons for adding things; the <b>map</b> on the left; and the <b>reading pane</b> on the right, which shows the focused thought in full.</p>
+</section>
+
+<section id="map">
+<h2>Reading the map</h2>
+<p>The map is a compass centred on the <b>focused thought</b>. Where another thought sits tells you how it relates to the focus:</p>
+<ul>
+  <li><b>Above</b>: broader thoughts. The focus is a specific case, part or example of these.</li>
+  <li><b>Below</b>: more specific thoughts, parts and examples of the focus.</li>
+  <li><b>Right</b>: everything the focus is related to through other frames, such as causes, effects, evidence, objections or reviews. Each card says which frame and which role.</li>
+  <li><b>Left</b>: siblings. These share a broader thought with the focus but aren't related to it directly, so their faint links run to that broader thought rather than to the focus. A thought can be a sibling in more than one way, under two broader thoughts or under one through two frames (say, both a specific case and an example of it). It still gets one card, marked "2 ways", with a link for each.</li>
+</ul>
+<p>Each line meets a card on the side facing the focus. Lines up and down leave the middle of the focus's top or bottom edge and curve into the middle of the card's edge; when two cards sit in the same column, their lines spread apart where they meet the cards so they don't overlap. Lines to the right leave from points spread along the focus's right side and curve into each card's left edge without crossing behind other cards in the column. Cards are solid, so a line that passes behind one is hidden by it.</p>
+<p>The style of each line follows the zone of the thought at its end: solid for the Vault, dashed for the Frontier, and faint for gaps. A line grows heavier each time you follow it, so well-travelled paths stand out over time. The line key in the map's bottom-left corner, above the card-size buttons, is a reminder: rest the pointer on an entry for a second to see an explanation with an example.</p>
+<p><b>Lines are relationships.</b> Rest the pointer on any line from the focus for a moment and a badge names its frame and who fills each role, with the rest of that relationship lit up. Click the line to inspect the relationship in the reading pane without leaving the thought you're on; <b>← Back</b> returns to the thought, and <b>Open in the map</b> makes the relationship the centre of the map. A relationship with three or more thoughts, such as a Review with its reviewer, venue, verdict and reason, gives each of them its own card on the right. Their lines leave the focus as one trunk and split at a small <b>merge marker</b> into a branch per card, with a dashed branch for an empty core role. The marker is a tilde in a dot or a cable tie across the bundle; switch between them with the marker buttons in the bottom-left corner of the map. Click the marker, or any line of the bundle, to inspect the relationship, and add or remove its thoughts there.</p>
+<p>Above and Below keep to the middle of the map and reach to its top and bottom edges, so they show as many cards as there is room for; broader thoughts gather at the bottom of their area, nearest the focus. The side columns run almost the full height, with Siblings stopping a little higher to leave room for the map's tools. To fit more or fewer cards, use the <b>−</b> and <b>+</b> card-size buttons in the bottom-left corner of the map, from 60% to 140%; the size is remembered. The merge-marker buttons sit beside them.</p>
+<p>When a region holds more cards than fit, it becomes a scrollable stack. Scroll it and the lines follow the cards, fading only as cards leave the view. Resizing the window rescales the map without rearranging it.</p>
+</section>
+
+<section id="moving">
+<h2>Moving around</h2>
+<p><b>Click any card</b> to focus it. The map rearranges smoothly around the new focus, with thoughts fading in and out as needed. <b>Back</b> in the header returns you to the thought you were on before.</p>
+<p><b>Search</b> finds thoughts whose title or text contains every word you type, best matches first: exact titles, then titles that start with your words, then other titles, then thoughts that only mention them in their text, with a snippet showing where. Press Enter to jump to the first result. To see everything instead, use <b>Islands</b> or <b>Gazetteer</b> for the whole web at once, the <b>Index</b> for a list, or <b>By frame</b> to browse relationships (see <a href="#views">Views</a>).</p>
+<p>The <b>reading pane</b> shows the focused thought in full: its text, image, recording or page details, and a list of its relationships written from its point of view, such as "This is a specific case of Hypertext research". Links in the text and the relationship list both take you to other thoughts.</p>
+</section>
+
+<section id="adding">
+<h2>Adding thoughts</h2>
+<ul>
+  <li><b>New note</b> writes a note straight into your Vault.</li>
+  <li><b>Capture page</b> adds a web page to the Frontier. See <a href="#web">Web pages</a>.</li>
+  <li><b>Add media</b> uploads an image, audio or video file as a new thought.</li>
+</ul>
+<p>The quickest way to grow the web is the <b>+ button</b> on the focused card. Type a title, either a new one or one that already exists, then choose where it goes: above (broader), below (more specific), left (a sibling under one of the broader thoughts), or right (any other frame, such as Cause, Evidence or Objection). Infolink creates the thought if needed and links it in one step. It won't add the same link twice.</p>
+<p>When a relationship itself is focused (see <a href="#linking">Linking</a>), its + button adds someone to one of its roles instead.</p>
+</section>
+
+<section id="maybe">
+<h2>Maybe related</h2>
+<p>Infolink points out thoughts that might belong together, and always says why. Near the bottom of the reading pane, <b>Maybe related</b> lists up to five, each with its reasons. When the focused thought isn't connected to anything, the same suggestions fill the empty map as dotted cards instead.</p>
+<p>A thought is suggested when:</p>
+<ul>
+  <li>its title appears in this thought's text, or this thought's title appears in its text;</li>
+  <li>one of them links to the other with <code>[[Title]]</code>, or quotes it with a transclusion, but there is no relationship between them yet;</li>
+  <li>a mention shares a sentence with a frame word such as "because", "led to" or "rejected". Then Infolink also suggests the frame and who plays which role, and places the card above, below or to the right accordingly;</li>
+  <li>the two use the same distinctive words. Common words such as "the", "and" or "however" are never compared, and neither is any word that appears in a large share of your thoughts, so only words that set a thought apart count. The suggestion names the words it matched on;</li>
+  <li>they were added within a quarter of an hour of each other, or are web pages from the same site.</li>
+</ul>
+<p>Choose <b>Link</b> to connect a suggestion. The link dialog opens with the other thought filled in, and with the frame and roles too when Infolink detected one. Otherwise it uses Jump, which just says the two are related; change the frame if a more specific one fits. Choose <b>×</b> if they aren't related, and that pair won't be suggested again. All of this is worked out on your computer from what Infolink already stores.</p>
+</section>
+
+<section id="linking">
+<h2>Linking</h2>
+<p>To relate the focused thought to another, choose <b>Link</b> in the reading pane. Pick a frame, the role this thought plays, and who fills the other role.</p>
+<p>A link can also start from a precise spot, called an <b>anchor</b>:</p>
+<ul>
+  <li><b>Text</b>: select some words in a note or a page's notes, then choose <b>Link selection</b>. Anchored passages get a bracket in the margin, coloured by frame.</li>
+  <li><b>Images</b>: drag across the image to mark a region.</li>
+  <li><b>Audio and video</b>: play to the right moment and choose <b>Mark in</b>, then <b>Mark out</b> at the end of the segment, then <b>Link segment</b>.</li>
+</ul>
+<p>Anchors in text move with their words when you edit, so a link stays attached to the passage it was made from.</p>
+<p>A relationship is a thing in its own right. Click a frame card, such as "Review: Mark Frisse", to focus it. The reading pane then lists every role and who fills it. From there you can fill an empty role or <b>Delete relationship</b>.</p>
+<p><b>Unlinking.</b> Every relationship in a thought's reading pane has a <b>×</b> at the end of its row, and rows that start from a passage, image region or stretch of audio or video say which, such as "from 0:02–0:04". Click × once and it turns into <b>Unlink?</b>; click again within three seconds to unlink. On a relationship's own page, each thought filling a role has the same ×. On audio and video, click a coloured segment in a lane for a menu: play that excerpt, open the thought it links to, open the relationship, or <b>Unlink this excerpt</b>. Unlinking takes just that thought, or that excerpt, out of the relationship. If fewer than two thoughts would be left, the whole relationship is removed. Removed relationships are kept in the data file, marked as deleted.</p>
+<p>A core role that nobody fills yet is a <b>gap</b>. Gaps appear on the map as faint cards. Click one to fill it, and use the Gaps view to find them all.</p>
+</section>
+
+<section id="writing">
+<h2>Writing notes</h2>
+<p>Choose <b>Edit</b> in the reading pane to change a note's title and text, then <b>Save</b>. Two pieces of syntax help notes refer to each other:</p>
+<ul>
+  <li><code>[[Another title]]</code> folds another thought into the note at that point, as a link you can open in place.</li>
+  <li><code>{{transclude:ID|exact words}}</code> quotes a passage from another note, live. If the source changes, the quote warns you that it no longer matches. Rather than typing this by hand, open the source note and choose <b>Copy transclusion</b> to get the code.</li>
+</ul>
+<p>To see where a note is quoted, look at <b>Transcluded in other thoughts</b> near the bottom of its reading pane. It lists each thought that quotes it, with the exact words, and says whether each quote still matches the note's text. Point at a quote to highlight that passage in the note, and click a thought's name to go to it.</p>
+<p>Infolink also reads your notes for words that suggest a relationship, such as "because", "led to", "rejected" or "however". These get a dotted underline. Click one to see the suggested frame, then accept it to set up the relationship, or dismiss it. The list of words lives under <code>lexicon</code> in <code>config.json</code>, so you can add your own.</p>
+</section>
+
+<section id="web">
+<h2>Web pages</h2>
+<p><b>Capture page</b> records a page's address, its title and a fingerprint of its text. Infolink keeps no copy of the page itself. Instead, it asks the Internet Archive's Wayback Machine to save one, and links to that archived copy.</p>
+<p>A captured page's reading pane shows:</p>
+<ul>
+  <li>its <b>status</b>: live, changed since you captured it, or gone;</li>
+  <li><b>Live page</b> and <b>Archived copy</b> links, with the date of the archived copy;</li>
+  <li><b>Check now</b>, which compares the live page with the fingerprint again;</li>
+  <li><b>Archive now</b>, which asks the Wayback Machine for a fresh copy. This can take a minute.</li>
+</ul>
+<p>Choose <b>Edit</b> to write your own notes about the page, and anchor links to them just as in any note. When a page has become part of your own thinking, <b>Move to Vault</b> takes it out of the Frontier.</p>
+</section>
+
+<section id="clipper">
+<h2>Clipping from the web</h2>
+<p>Two bookmarklets bring the web into Infolink. A bookmarklet is a bookmark that runs a small program instead of opening a page.</p>
+<ul>
+  <li><b>Infolink clipper</b> adds a toolbar to the page you're on, where you queue passages of text, pictures, video and sound, then send them all to Infolink at once along with the page. The toolbar then takes itself off the page, which works just as before.</li>
+  <li><b>Capture page</b> saves the page you're on and nothing else, in one click, with no toolbar. It's the same as <b>Capture page</b> in Infolink, without copying the address.</li>
+</ul>
+
+<div class="clip-install">
+  <a class="clip-link" href="__CLIPPER_HREF__" title="Drag me to your bookmarks bar">Infolink clipper</a>
+  <a class="clip-link" href="__CAPTURE_HREF__" title="Drag me to your bookmarks bar">Capture page</a>
+  <div><b>Drag these buttons to your bookmarks bar.</b> Or copy one:
+    <button class="btn" type="button" data-copy="0">Copy the clipper</button><button class="btn" type="button" data-copy="1">Copy Capture page</button><span id="clip-copied" role="status"></span></div>
+</div>
+
+<h3>Installing it</h3>
+<ul>
+  <li><b>Chrome, Edge, Firefox, Safari:</b> show the bookmarks bar (in Chrome and Edge, Ctrl+Shift+B or ⌘⇧B), then drag either button above onto it. Install one or both.</li>
+  <li><b>If dragging doesn't work:</b> press its <b>Copy</b> button, bookmark any page, edit that bookmark, and paste what you copied in place of its address. Name it "Infolink clipper" or "Capture page".</li>
+  <li><b>To try the clipper first,</b> click its button above: the toolbar opens on this page.</li>
+</ul>
+<p>Both bookmarklets carry this Infolink's address and a private key, so they only send to your Infolink and other web pages can't use them to write into yours. Keep them to yourself. If you change Infolink's port or delete <code>config.json</code>, come back here and drag them again; old ones will say they aren't Infolink's current clipper.</p>
+
+<h3>Capturing a page</h3>
+<p>Click <b>Capture page</b> in your bookmarks bar. A small Infolink window opens, saves the page as a web thought in the Frontier (or tells you it's already there), asks the Wayback Machine to keep a copy, and closes after a few seconds. Nothing is added to the page you're reading. The only time something appears on it is when your browser blocks the window: then a short notice asks you to allow pop-ups for that site and click again.</p>
+
+<h3>Using the clipper</h3>
+<ol>
+  <li>On the page you want to clip from, click <b>Infolink clipper</b> in your bookmarks bar. The toolbar appears in the bottom-right corner; <b>⇱</b> moves it to another corner.</li>
+  <li><b>Text:</b> select a passage as you normally would, then press <b>Add selection</b>. Queued passages stay highlighted on the page. Add as many as you like.</li>
+  <li><b>Pictures, video and sound:</b> press <b>Pick media</b>, then point at the page. Whatever can be clipped gets an outline and a label; click to add it, or click a queued one again to take it out. While picking, clicks pick instead of following links, so press <b>Esc</b> or <b>Picking…</b> to stop. Players that aren't on screen, such as background sound, are listed under the queue to add from there.</li>
+  <li><b>Part of a video or a recording:</b> once it's queued, stop picking, play it, and press <b>In</b> and <b>Out</b> in the toolbar where the part starts and ends. <b>Whole</b> goes back to all of it.</li>
+  <li>Write a <b>note</b> about the page if you like, then press <b>Send</b>. With nothing queued, <b>Send the page to Infolink</b> saves just the page, like Capture page.</li>
+</ol>
+<p>A small Infolink window opens, saves the clip, lists what it made and closes after a few seconds (hover over it to keep it open). An Infolink tab that's already open shows the new thoughts straight away. The clip goes into the workspace you opened last. Close the toolbar with <b>×</b> or <b>Cancel</b>; if anything is queued, press it a second time to confirm. Clicking the bookmarklet again also closes it.</p>
+
+<h3>What a clip becomes</h3>
+<ul>
+  <li><b>The page</b> becomes a web thought in the Frontier, as if you had captured it, with an archived copy requested from the Wayback Machine. If you already have the page, the clips join it.</li>
+  <li><b>Each passage</b> becomes a note in the Frontier holding the quotation. Its reading pane has a <b>Show on the page ↗</b> link that opens the page scrolled to the passage and highlighted, in browsers that support that.</li>
+  <li><b>Each picture, video or sound</b> becomes an image, video or audio thought in the Frontier, with its own copy of the file. A part you marked with In and Out becomes an anchored segment.</li>
+  <li><b>Your note</b> becomes a note in the Vault, linked to the page as <b>Related</b>.</li>
+</ul>
+<p>Every passage and file is linked to the page with <b>Part of</b>, so on the map they sit below the page. Passages and files are other people's work, so they start in the Frontier; <b>Move to Vault</b> when one becomes your own.</p>
+
+<h3>What it can't clip</h3>
+<ul>
+  <li><b>Streaming video</b> (YouTube, Netflix and the like) has no single file to copy. The clipper keeps a note with a link and your In and Out times instead.</li>
+  <li><b>Pictures behind a sign-in</b> may not come through. The clipper first reads files through the page, as you see them. When the site doesn't allow that, Infolink downloads the file itself, without your sign-in, and some sites refuse that.</li>
+  <li><b>Things inside embedded frames</b>, such as an embedded tweet or video player from another site, and text drawn as a picture (Google Docs, some PDF viewers) can't be picked or selected.</li>
+  <li><b>Some sites keep new windows apart from themselves.</b> There the toolbar asks you to press <b>Send</b> once more and sends the clip another way. A few sites forbid sending anything elsewhere at all; the toolbar says so, and <b>Capture page</b> in Infolink still works for their address.</li>
+  <li><b>Phones and tablets</b> have no pointer to hover with, and adding bookmarklets there is awkward. The clipper is made for desktop browsers.</li>
+  <li><b>Pop-up blockers:</b> if the clip window doesn't open, allow pop-ups for the site you're clipping from and press Send again.</li>
+</ul>
+</section>
+
+<section id="views">
+<h2>Views</h2>
+<p>The buttons above the map switch between four views of the same web. Rest the pointer on one for a second for a reminder.</p>
+<ul>
+  <li><b>Neighbourhood</b>: the compass map described above.</li>
+  <li><b>Islands</b>: a map of everything at once. Each group of thoughts joined by any relationship is an island, and the ground rises where links are dense. Bigger dots have more connections, and thoughts with no connections sit on a shore along the bottom. Drag to pan, scroll or use the buttons to zoom, ⤢ to fit everything and ◎ to centre on the focused thought. Click a thought to focus it; double-click to open its Neighbourhood. Where labels would overlap, the less connected ones are hidden until you point at them or zoom in. Choose <b>Key</b> to hide or show the key.
+    <br><b>Relationships on the map:</b> two thoughts in a relationship share a line. Three or more are drawn as a bundle of curves meeting at a merge marker in the middle of them, in the colours of their roles. Rest the pointer on a line or marker to see what the relationship is, and click to inspect it in the reading pane. The two buttons under the zoom controls switch the marker between a tilde and a cable tie, the same choice as in the Neighbourhood.
+    <br><b>Connecting thoughts on the map:</b> zoom in until small <b>+</b> handles appear beside each thought (they're hidden when zoomed out, to keep the map clear). Click a thought's + and a dashed line follows your pointer; you can still drag to pan. Click another thought to connect the two: the link dialog opens with both filled in, so you choose the frame and who plays which role, with a frame already picked when Infolink suggests one. Click the water, press Escape, or cancel the dialog to stop. You can also do it from the keyboard: focus a + and press Enter, then focus a thought and press Enter.
+    <br>When a new link or an unlink changes which island a thought belongs to, such as a loose thought joining an island or a thought leaving one for the shore, the map lays itself out again, keeping your zoom and centring on the thought you were working with. Links inside an island leave the map as it is, so nothing jumps while you work; the ⟳ button lights up to show the layout could be tidied, and clicking it lays the map out afresh.</li>
+  <li><b>Gazetteer</b>: every island as a card, with a small outline of its shape, its counts, and a tree from its broadest thoughts down. Thoughts related through other frames appear as tags under the thought they're related to, with their role, such as "cause" or "evidence". Order the cards by size, most recently changed or A to Z, and choose <b>Show broadest thoughts</b> for a shorter version. Loose thoughts get their own card with their Maybe related suggestions.</li>
+  <li><b>Index</b>: every thought in one list, including ones not connected to anything. Filter by words, kind, zone or frame, tick <b>Unconnected only</b> to find thoughts you haven't linked yet, and sort by title, newest, most connected or kind. Click a row to focus that thought; the list stays as it was.</li>
+  <li><b>By frame</b>: start from a kind of relationship instead of a thought. Pick a frame on the left to see every relationship of that kind, with who fills each role and any empty roles to fill.</li>
+  <li><b>Gaps</b>: every relationship with an empty core role, with its roles listed alphabetically, so you can see what is missing and fill it in.</li>
+  <li><b>Timeline</b>: every thought by the date it was added, newest at the top, grouped by month.</li>
+  <li><b>Outline</b>: the broader-and-narrower structure as an indented list, for when you want to see the whole hierarchy at once.</li>
+</ul>
+</section>
+
+<section id="query">
+<h2>Query</h2>
+<p>The <b>Query</b> view asks the web questions in <b>Infolink Query Language</b>, a small language in the family of Datalog. Write a query, press <b>Run</b> (or Ctrl+Enter), and the answers appear in a table: thoughts open in the reading pane, relationships open in the inspector, and anchors jump to their passage or moment. Queries run on Infolink's server, against the workspace you're in (and against the past, if you've moved the time scrubber back). The colours in the editor come from your theme.</p>
+<h3>Frames are predicates, roles are keywords</h3>
+<pre><code>review(reviewer: R, submission: S, verdict: V)</code></pre>
+<p>Each frame is written by its name in snake_case (<code>part_of</code>, <code>review</code>, <code>commercial_transfer</code>), and its roles are named arguments, also in snake_case (<code>review_text</code>). Leave out any role you don't care about. Each row of the answer is one way of filling in the variables.</p>
+<h3>Values</h3>
+<ul>
+  <li><code>R</code>, <code>Paper</code>: a <b>variable</b>, written with a capital letter. A variable used twice must be the same thing both times. <code>_</code> matches anything.</li>
+  <li><code>@"The Web paper (1991)"</code>: a <b>thought</b>, by its title. Type <code>@</code> in the editor to pick one. If two thoughts share a title, use its id instead: <code>@t_webpaper</code>.</li>
+  <li><code>"text"</code> is text, and <code>~"text"</code> matches anything containing it, ignoring capitals: <code>thought(id: T, title: ~"link")</code>.</li>
+  <li><code>none</code> means a role is empty: <code>review(submission: S, review_text: none)</code>.</li>
+  <li>Numbers, and bare words such as <code>web</code> or <code>frontier</code>.</li>
+</ul>
+<h3>Several fillers of one role</h3>
+<p>Repeat a keyword to ask for several fillers of the same role in <em>one</em> relationship; each repeat is a different filler. <code>part_of(whole: W, part: @"HTTP", part: @"HTML")</code> finds a whole with both parts in a single relationship, while <code>part_of(whole: W, part: @"HTTP"), part_of(whole: W, part: @"HTML")</code> allows two separate ones. When two variables are interchangeable, as in <code>part_of(part: A, part: B)</code>, each pair is listed once.</p>
+<h3>Combining</h3>
+<ul>
+  <li>A comma means <b>and</b>: <code>causation(cause: C, effect: X), evidence(evidence: E, claim: X)</code>.</li>
+  <li><code>not</code> rules things out: <code>causation(effect: E), not causation(cause: E)</code> finds effects that cause nothing further.</li>
+  <li>Comparisons: <code>=</code>, <code>!=</code>, <code>&lt;</code>, <code>&gt;</code>, <code>&lt;=</code>, <code>&gt;=</code>.</li>
+  <li><code>R = review(…)</code> gives you the relationship itself as an answer.</li>
+</ul>
+<h3>Built-ins</h3>
+<ul>
+  <li><code>thought(id:, kind:, zone:, title:, body:, created:, url:)</code> for facts about thoughts: <code>thought(id: T, kind: web, zone: frontier)</code>.</li>
+  <li><code>relation(frame:, role:, filler:)</code> for any relationship of any frame: <code>relation(frame: F, role: Role, filler: @"HTTP")</code>.</li>
+</ul>
+<h3>Anchors</h3>
+<p>Follow a filler with <code>at</code> to ask about its anchor: <code>at A</code> gives the anchor itself, <code>at ~"rejected"</code> matches an anchored passage containing a word, <code>at none</code> means the filler isn't anchored, and <code>at time(from: S, to: T)</code> or <code>at region(x: X, y: Y, w: W, h: H)</code> match moments in recordings and areas of images, with their numbers.</p>
+<pre><code>relation(role: Role, filler: V at time(from: S, to: T)), S &lt; 60</code></pre>
+<h3>Rules</h3>
+<p>Rules define new predicates, with named arguments too. They go before the query, use <code>:-</code> for "if", end with a full stop, and can be recursive:</p>
+<pre><code>within(thing: X, whole: Y) :- part_of(part: X, whole: Y).
+within(thing: X, whole: Y) :- generalization(specific: X, general: Y).
+within(thing: X, whole: Z) :- within(thing: X, whole: Y), within(thing: Y, whole: Z).
+
+within(thing: @"HTTP", whole: W)</code></pre>
+<p>A rule can't use <code>not</code> on itself through recursion. Comments start with <code>--</code>.</p>
+<h3>In the editor</h3>
+<p>Typing suggests frames and rules at the start of a predicate, role names inside one, and thoughts after <code>@</code>; use the arrow keys and Enter or Tab to accept. Mistakes are underlined where they are, with a plain explanation below the editor. The side panel has worked <b>Examples</b>, your <b>Recent</b> queries for this workspace, and a short <b>Help</b>. A query that runs longer than five seconds is stopped.</p>
+</section>
+
+<section id="frames">
+<h2>Frames</h2>
+<p>Infolink comes with these frames:</p>
+<ul>
+  <li><b>Generalization</b> (General, Specific), <b>Part of</b> (Whole, Part) and <b>Example</b> (Concept, Example), which make up the map's vertical axis.</li>
+  <li><b>Causation</b> (Cause, Effect), <b>Precedence</b> (Before, After), <b>Evidence</b> (Evidence, Claim) and <b>Objection</b> (Objection, Claim).</li>
+  <li><b>Review</b> (Reviewer, Submission, Venue, Verdict, Reason, Review text) and <b>Commercial transfer</b> (Buyer, Seller, Goods, Money), which show how a frame can have many roles.</li>
+  <li><b>Jump</b>, for "these are related" when you don't want to say more.</li>
+</ul>
+<p>Choose <b>Frames</b> in the header to edit them or make your own. Each role has a name, a colour, a <b>phrase</b> describing the relationship from that role's side (such as "{Effect} was caused by this"), and a <b>direction</b>:</p>
+<ul>
+  <li>A frame with exactly two roles, one set to <b>up</b> and one to <b>down</b>, becomes part of the vertical axis, like Generalization.</li>
+  <li>Roles set to <b>side</b> appear on the right of the map.</li>
+</ul>
+<p>You can delete frames you made yourself. The built-in frames can be edited but not deleted.</p>
+</section>
+
+<section id="history">
+<h2>Versions, deleting, exporting</h2>
+<p>Every change to a thought is kept. <b>Versions</b> in the reading pane lists each saved state of it, oldest to newest.</p>
+<p><b>Delete</b> removes a thought from your web after asking you to confirm. Its history is kept in the data file.</p>
+<p><b>Export</b> in the header writes the whole web to the <code>exports</code> folder as a plain HTML site that can be read without Infolink, for sharing or safekeeping.</p>
+</section>
+
+<section id="workspaces">
+<h2>Workspaces</h2>
+<p>A workspace is a separate web of thoughts with its own relationships, frames and media; nothing in one shows up in another. The button beside the Infolink name shows the workspace you're in. Click it to:</p>
+<ul>
+  <li><b>Switch</b>: click a workspace in the list. The map, reading pane, history, search and every view then show only that workspace.</li>
+  <li><b>New workspace…</b>: give it a name. It starts with the built-in frames and one note named after it, which becomes its home thought.</li>
+  <li><b>Rename…</b>: rename the workspace you're in.</li>
+  <li><b>×</b>: delete another workspace (not the one you're in, and not the last one). Its folder is moved to <code>workspaces/.deleted</code>, so you can recover it by moving it back.</li>
+</ul>
+<p>Settings such as the theme, card size and reading pane width are shared by all workspaces, and exports from every workspace go to the same <code>exports</code> folder, each in a folder named after its workspace. Each browser tab keeps to the workspace it is showing, so two tabs can show two workspaces; a new tab opens the workspace you opened last.</p>
+</section>
+
+<section id="looks">
+<h2>Themes and layout</h2>
+<p>Choose <b>Theme</b> in the header to change how Infolink looks. There are seventeen, from the earthy default, Leaf, to editor themes such as Monokai and Nord, and themes after LCARS, the original Deus Ex and the film <i>Hackers</i>. Each theme draws its own version of the Infolink logo, which also becomes the browser tab icon.</p>
+<p>The theme you choose becomes the default: it is saved as <code>defaultTheme</code> in <code>config.json</code>, and Infolink opens with it next time. You can also set it there by hand, using the theme's file name without <code>.css</code>, such as <code>"hazard-sign"</code>.</p>
+<p>To make your own theme, copy <code>static/themes/leaf.css</code>, which lists every setting a theme can change, give it a new name on its <code>@name</code> line, and change the values. It appears in the picker straight away. For its own logo, add an SVG to <code>static/themes/logos/</code> with the same file name.</p>
+<p>Drag the line between the map and the reading pane to change their widths. Double-click the line to reset it. The width is remembered as <code>readerWidth</code> in <code>config.json</code>.</p>
+</section>
+
+<section id="data">
+<h2>Your data</h2>
+<p>Everything Infolink knows is kept as readable JSON files in its own folder, so it is easy to back up, inspect or move. Settings are shared; everything else belongs to a workspace.</p>
+<ul>
+  <li><code>config.json</code>: shared settings, including the port, the default theme, the workspace opened last (<code>workspace</code>), the merge marker (<code>bundleMarker</code>: <code>tilde</code> or <code>tie</code>), the Neighbourhood card size (<code>tileScale</code>, 0.6 to 1.4), the web clipper's private key (<code>clipToken</code>), whether Infolink is locked (<code>locked</code>, see below) and the frame-suggestion words.</li>
+  <li><code>workspaces/<i>name</i>/</code>: one folder per workspace, holding:
+    <ul>
+      <li><code>workspace.json</code>: its name, when it was made and its home thought.</li>
+      <li><code>data/thoughts.json</code>: every thought and its version history.</li>
+      <li><code>data/frames.json</code>: frame definitions. Each workspace has its own, so frames you add or edit in one don't change another.</li>
+      <li><code>data/instances.json</code>: relationships and their anchors.</li>
+      <li><code>data/suggestions.json</code>: frame suggestions you have accepted or dismissed.</li>
+      <li><code>data/pages.json</code>: fingerprints, health checks and archive links for web pages.</li>
+      <li><code>data/dismissals.json</code>: pairs of thoughts you marked as not related.</li>
+      <li><code>media/</code>: the images, audio and video added to that workspace.</li>
+    </ul></li>
+  <li><code>exports/</code>: HTML exports, shared, with one folder per workspace.</li>
+  <li><code>sample-media/</code>: the example web's media, copied into the example workspace when it is made.</li>
+</ul>
+<p>To back up, copy the whole folder; to back up one workspace, copy its folder. To start again with the example web, stop Infolink, delete <code>workspaces/</code> and <code>config.json</code>, and start it again.</p>
+<h3 id="locked">Locking Infolink</h3>
+<p>To make Infolink read-only, set <code>"locked": true</code> in <code>config.json</code>. It takes effect at the next request, with no restart; reload any open Infolink tabs. Locked, you can still browse every view, search, run queries, switch workspaces and read everything, but nothing can be added, changed, deleted, captured, clipped or exported. A <b>Locked</b> label appears in the header. Buttons that would change something stay in place but are dimmed with a small lock; rest the pointer on one to see why. Theme and layout changes still show on screen but aren't saved. Set it back to <code>false</code> to unlock.</p>
+<p>Infolink runs only on your own computer, at 127.0.0.1, and has no login. The only things it sends over the internet are requests to the web pages you capture, for files you clip that your browser couldn't hand over, and to the Wayback Machine.</p>
+</section>
+
+<section id="try">
+<h2>A short walkthrough</h2>
+<p>The example web includes the story of Tim Berners-Lee's paper on the World Wide Web, which the Hypertext '91 conference turned down. Here is a way to try the main features on it:</p>
+<ol>
+  <li>Open <b>The Web paper (1991)</b>. It is the home thought, so Infolink opens on it, or you can search for it.</li>
+  <li>Notice "Hypertext research, 1987–91" above it, its parts HTTP, HTML and URL below, and its siblings, such as HyperCard, on the left.</li>
+  <li>In the reading pane, look at the bracket in the margin beside "The committee rejected it". That passage is anchored to a Review relationship.</li>
+  <li>On the right of the map, click <b>Review: Mark Frisse</b>. The map now centres on the review itself, and its Review text role shows as a gap.</li>
+  <li>Use the + button to add a thought to that role, or switch to <b>Gaps</b> to see it listed with any other unfilled roles.</li>
+  <li>Choose <b>Back</b> to return to the Web paper, select another sentence, and choose <b>Link selection</b> to anchor a new relationship to it.</li>
+  <li>Search for <b>Gopher (1991)</b>, which isn't connected to anything. Instead of an empty map, you'll see NCSA Mosaic as a dotted "maybe related" card, because the Mosaic page names Gopher. Choose Link on it to connect them.</li>
+  <li>Switch to <b>Index</b> and tick <b>Unconnected only</b> to check nothing else is left loose, then try <b>By frame</b> and pick Causation to see every cause and effect at once.</li>
+  <li>Finally, choose <b>New note</b> and write a sentence containing "because". When you open the note, the word has a dotted underline offering a Causation frame.</li>
+</ol>
+</section>
+
+<section id="keys">
+<h2>Keys and small things</h2>
+<ul>
+  <li><b>Escape</b> closes any dialog or menu.</li>
+  <li><b>Enter</b> in search opens the first result. In the + menu, Enter moves to the placement choices.</li>
+  <li>With the divider between map and reading pane focused, the <b>left and right arrow keys</b> resize them.</li>
+  <li>Resting the pointer on a view button or a line key entry for a second shows what it means.</li>
+</ul>
+</section>
+
+</main>
+</div>
+<script>
+  // Mark the contents entry for the section being read.
+  const links = [...document.querySelectorAll(".guide-toc a")];
+  const obs = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
+  }), { rootMargin: "-20% 0px -70% 0px" });
+  document.querySelectorAll(".guide-body section").forEach((s) => obs.observe(s));
+  // Copy a clipper bookmarklet, for browsers where dragging it to the bookmarks bar doesn't work.
+  document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", async () => {
+    const out = document.getElementById("clip-copied");
+    try { await navigator.clipboard.writeText(document.querySelectorAll(".clip-link")[+b.dataset.copy].href); out.textContent = "Copied."; }
+    catch (e) { out.textContent = "Couldn't copy: right-click the button and choose Copy link instead."; }
+  }));
+  // The tab icon follows the theme's logo, as in the app.
+  window.addEventListener("load", () => {
+    const m = /url\(["']?([^"')]+)["']?\)/.exec(getComputedStyle(document.querySelector(".brand-mark")).backgroundImage);
+    if (m) document.querySelector('link[rel="icon"]').href = m[1];
+  });
+</script>
+</body>
+</html>

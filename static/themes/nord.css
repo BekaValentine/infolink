@@ -1,0 +1,105 @@
+/*
+  @name Nord
+  @description Arctic, north-bluish calm: Polar Night greys with Frost blues and soft Aurora accents.
+  @swatch #2E3440 #88C0D0 #A3BE8C #EBCB8B
+*/
+:root {
+  --logo: url("/static/themes/logos/nord.svg");
+  --scheme: dark;
+  --ground: #2E3440;
+  --bone: #434C5E;
+  --paper: #3B4252;
+  --black: #242933;
+  --ink: #ECEFF4;
+  --ink-2: #D8DEE9;
+  --muted: #A7B1C2;
+  --line: #4C566A;
+  --hair: #434C5E;
+  --sage: #A3BE8C;
+  --moss: #A3BE8C;
+  --forest: #81A1C1;
+  --steel: #81A1C1;
+  --rust: #BF616A;
+  --camel: #EBCB8B;
+  --pending: #B48EAD;
+  --live: #A3BE8C;
+  --drift: #EBCB8B;
+  --gone: #BF616A;
+  --font: Inter, system-ui, -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font);
+  --display-weight: 600;
+  --display-tracking: -.02em;
+  --r: 6px;
+  --pill: 18px;
+  --accent: #88C0D0;
+  --text: #E5E9F0;
+  --band-bg: #242933;
+  --band-ink: #ECEFF4;
+  --band-ink-2: #D8DEE9;
+  --band-line: #4C566A;
+  --band-field: #2E3440;
+  --band-muted: #9AA5B8;
+  --band-hover: #3B4252;
+  --band-hover-line: #88C0D0;
+  --ground-image: linear-gradient(180deg, #2E3440, #2B303B);
+  --grain: 0;
+  --view-bg: rgba(36, 41, 51, .5);
+  --panel-bg: #3B4252;
+  --reader-bg: #272C36;
+  --modal-bg: #2E3440;
+  --label: #9AA5B8;
+  --ring: #434C5E;
+  --scroll-thumb: #616E88;
+  --tile-bg: #3B4252;
+  --tile-image: none;
+  --tile-border: #4C566A;
+  --tile-radius: 8px;
+  --tile-shadow: 0 6px 16px rgba(0, 0, 0, .18);
+  --tile-hover: #88C0D0;
+  --center-bg: #88C0D0;
+  --center-image: linear-gradient(160deg, #8FBCBB, #88C0D0 55%, #81A1C1);
+  --center-ink: #242933;
+  --center-kick: rgba(36, 41, 51, .72);
+  --center-sub: rgba(36, 41, 51, .78);
+  --center-border: #88C0D0;
+  --center-shadow: 0 18px 40px rgba(0, 0, 0, .3);
+  --plus-bg: #A3BE8C;
+  --plus-ink: #242933;
+  --plus-hover: #B9D0A6;
+  --stretch-bg: #434C5E;
+  --wave-bg: #242933;
+  --wave-fg: #88C0D0;
+  --rd-ink: #242933;
+  --k-note: #ECEFF4;
+  --k-image: #A3BE8C;
+  --k-video: #81A1C1;
+  --k-audio: #EBCB8B;
+  --k-web: #D08770;
+  --k-frame: #B48EAD;
+  --changed-bg: #4A463A;
+  --changed-line: #6E674F;
+  --del-bg: #4D3A40;
+  --ins-bg: #3A4A3C;
+  --role-filter: brightness(1.65) saturate(1.05);
+}
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #88C0D0; color: #242933; border-color: #88C0D0; }
+.view-tabs button[aria-selected="true"] .rd { background: #242933; color: #88C0D0; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.band-row button.ws-btn { padding: 0 12px 3px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.rels li.rel-row .unlink { padding: 2.5px 7px 5.5px 7px; }
+.ts-ctl button { padding: 0 6px 3px 6px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1.5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

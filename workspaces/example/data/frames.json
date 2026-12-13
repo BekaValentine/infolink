@@ -1,0 +1,257 @@
+{
+  "generalization": {
+    "name": "Generalization",
+    "description": "A broader topic and a more specific one.",
+    "roles": [
+      {
+        "name": "General",
+        "dir": "up",
+        "color": "#1E1F1C",
+        "phrase": "is the broader topic over {Specific}",
+        "core": true
+      },
+      {
+        "name": "Specific",
+        "dir": "down",
+        "color": "#5E6B4E",
+        "phrase": "is a specific case of {General}",
+        "core": true
+      }
+    ],
+    "id": "generalization",
+    "builtin": true
+  },
+  "part_of": {
+    "name": "Part of",
+    "description": "A whole and one of its parts.",
+    "roles": [
+      {
+        "name": "Whole",
+        "dir": "up",
+        "color": "#2F3A2E",
+        "phrase": "is made partly of {Part}",
+        "core": true
+      },
+      {
+        "name": "Part",
+        "dir": "down",
+        "color": "#7F8E70",
+        "phrase": "is part of {Whole}",
+        "core": true
+      }
+    ],
+    "id": "part_of",
+    "builtin": true
+  },
+  "causation": {
+    "name": "Causation",
+    "description": "One thing brings about another.",
+    "roles": [
+      {
+        "name": "Cause",
+        "dir": "side",
+        "color": "#6B7A3E",
+        "phrase": "led to {Effect}",
+        "core": true
+      },
+      {
+        "name": "Effect",
+        "dir": "side",
+        "color": "#3F4A2C",
+        "phrase": "came out of {Cause}",
+        "core": true
+      }
+    ],
+    "id": "causation",
+    "builtin": true
+  },
+  "precedence": {
+    "name": "Precedence",
+    "description": "One thing came before another.",
+    "roles": [
+      {
+        "name": "Before",
+        "dir": "side",
+        "color": "#8C8473",
+        "phrase": "came before {After}",
+        "core": true
+      },
+      {
+        "name": "After",
+        "dir": "side",
+        "color": "#5A554A",
+        "phrase": "came after {Before}",
+        "core": true
+      }
+    ],
+    "id": "precedence",
+    "builtin": true
+  },
+  "evidence": {
+    "name": "Evidence",
+    "description": "Something that supports a claim.",
+    "roles": [
+      {
+        "name": "Evidence",
+        "dir": "side",
+        "color": "#4F6D86",
+        "phrase": "supports {Claim}",
+        "core": true
+      },
+      {
+        "name": "Claim",
+        "dir": "side",
+        "color": "#1E1F1C",
+        "phrase": "is supported by {Evidence}",
+        "core": true
+      }
+    ],
+    "id": "evidence",
+    "builtin": true
+  },
+  "objection": {
+    "name": "Objection",
+    "description": "Something that argues against a claim.",
+    "roles": [
+      {
+        "name": "Objection",
+        "dir": "side",
+        "color": "#A4542F",
+        "phrase": "argues against {Claim}",
+        "core": true
+      },
+      {
+        "name": "Claim",
+        "dir": "side",
+        "color": "#1E1F1C",
+        "phrase": "is challenged by {Objection}",
+        "core": true
+      }
+    ],
+    "id": "objection",
+    "builtin": true
+  },
+  "example": {
+    "name": "Example",
+    "description": "A concept and an instance of it.",
+    "roles": [
+      {
+        "name": "Concept",
+        "dir": "up",
+        "color": "#6E5440",
+        "phrase": "is illustrated by {Example}",
+        "core": true
+      },
+      {
+        "name": "Example",
+        "dir": "down",
+        "color": "#B89C7A",
+        "phrase": "is an example of {Concept}",
+        "core": true
+      }
+    ],
+    "id": "example",
+    "builtin": true
+  },
+  "jump": {
+    "name": "Jump",
+    "description": "These are related; no further meaning given.",
+    "roles": [
+      {
+        "name": "Related",
+        "dir": "side",
+        "color": "#7D8A93",
+        "phrase": "relates to {Related}",
+        "core": true
+      }
+    ],
+    "id": "jump",
+    "builtin": true
+  },
+  "review": {
+    "name": "Review",
+    "description": "Someone judges a submission at a venue.",
+    "roles": [
+      {
+        "name": "Reviewer",
+        "dir": "side",
+        "color": "#6C6478",
+        "phrase": "reviewed {Submission}",
+        "core": true
+      },
+      {
+        "name": "Submission",
+        "dir": "side",
+        "color": "#1E1F1C",
+        "phrase": "was reviewed by {Reviewer} at {Venue}: {Verdict}",
+        "core": true
+      },
+      {
+        "name": "Venue",
+        "dir": "side",
+        "color": "#7D8A93",
+        "phrase": "hosted the review of {Submission}",
+        "core": false
+      },
+      {
+        "name": "Verdict",
+        "dir": "side",
+        "color": "#5A554A",
+        "phrase": "was the verdict on {Submission}",
+        "core": true
+      },
+      {
+        "name": "Reason",
+        "dir": "side",
+        "color": "#A07F5B",
+        "phrase": "was the reason {Submission} got its verdict",
+        "core": true
+      },
+      {
+        "name": "Review text",
+        "dir": "side",
+        "color": "#8C8473",
+        "phrase": "is the written review of {Submission}",
+        "core": true
+      }
+    ],
+    "id": "review",
+    "builtin": true
+  },
+  "commerce": {
+    "name": "Commercial transfer",
+    "description": "Goods change hands for money.",
+    "roles": [
+      {
+        "name": "Buyer",
+        "dir": "side",
+        "color": "#4F6D86",
+        "phrase": "bought {Goods} from {Seller}",
+        "core": true
+      },
+      {
+        "name": "Seller",
+        "dir": "side",
+        "color": "#A4542F",
+        "phrase": "sold {Goods} to {Buyer}",
+        "core": true
+      },
+      {
+        "name": "Goods",
+        "dir": "side",
+        "color": "#5E6B4E",
+        "phrase": "was sold by {Seller} to {Buyer}",
+        "core": true
+      },
+      {
+        "name": "Money",
+        "dir": "side",
+        "color": "#A07F5B",
+        "phrase": "paid for {Goods}",
+        "core": false
+      }
+    ],
+    "id": "commerce",
+    "builtin": true
+  }
+}

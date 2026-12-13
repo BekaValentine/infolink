@@ -1,0 +1,110 @@
+/*
+  @name Monokai
+  @description The classic code-editor palette: warm charcoal with hot pink, lime, aqua and amber. Monospaced type throughout.
+  @swatch #272822 #F92672 #A6E22E #66D9EF
+*/
+:root {
+  --logo: url("/static/themes/logos/monokai.svg");
+  --scheme: dark;
+  --ground: #272822;
+  --bone: #3E3D32;
+  --paper: #2D2E27;
+  --black: #1E1F1A;
+  --ink: #F8F8F2;
+  --ink-2: #CFCFC2;
+  --muted: #A59F85;
+  --line: #49483E;
+  --hair: #3E3D32;
+  --sage: #A6E22E;
+  --moss: #A6E22E;
+  --forest: #66D9EF;
+  --steel: #66D9EF;
+  --rust: #F92672;
+  --camel: #E6DB74;
+  --pending: #AE81FF;
+  --live: #A6E22E;
+  --drift: #E6DB74;
+  --gone: #F92672;
+  --font: "JetBrains Mono", "Fira Code", "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+  --font-display: var(--font);
+  --display-weight: 700;
+  --display-tracking: -.01em;
+  --r: 4px;
+  --pill: 4px;
+  --accent: #A6E22E;
+  --text: #F8F8F2;
+  --band-bg: #1E1F1A;
+  --band-ink: #F8F8F2;
+  --band-ink-2: #CFCFC2;
+  --band-line: #49483E;
+  --band-field: #272822;
+  --band-muted: #908A6F;
+  --band-hover: #3E3D32;
+  --band-hover-line: #A6E22E;
+  --ground-image: none;
+  --grain: 0;
+  --view-bg: rgba(30, 31, 26, .55);
+  --panel-bg: #2D2E27;
+  --reader-bg: #1E1F1A;
+  --modal-bg: #272822;
+  --label: #908A6F;
+  --ring: #3E3D32;
+  --scroll-thumb: #75715E;
+  --tile-bg: #2D2E27;
+  --tile-image: none;
+  --tile-border: #49483E;
+  --tile-radius: 4px;
+  --tile-shadow: none;
+  --tile-hover: #66D9EF;
+  --center-bg: #F92672;
+  --center-image: none;
+  --center-ink: #1E1F1A;
+  --center-kick: rgba(30, 31, 26, .78);
+  --center-sub: rgba(30, 31, 26, .8);
+  --center-border: #F92672;
+  --center-shadow: 0 0 0 1px #F92672, 0 16px 40px rgba(0, 0, 0, .45);
+  --plus-bg: #A6E22E;
+  --plus-ink: #1E1F1A;
+  --plus-hover: #C2F06A;
+  --stretch-bg: #34352C;
+  --wave-bg: #1E1F1A;
+  --wave-fg: #A6E22E;
+  --rd-ink: #1E1F1A;
+  --k-note: #F8F8F2;
+  --k-image: #A6E22E;
+  --k-video: #66D9EF;
+  --k-audio: #E6DB74;
+  --k-web: #FD971F;
+  --k-frame: #AE81FF;
+  --changed-bg: #3B3624;
+  --changed-line: #6B5F2A;
+  --del-bg: #4A2230;
+  --ins-bg: #2E3A1E;
+  --role-filter: brightness(1.8) saturate(1.35);
+}
+.brand::after { content: "_"; color: #A6E22E; animation: blink 1.1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.tile .kick { letter-spacing: .06em; }
+.r-title::before { content: "# "; color: #75715E; }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #A6E22E; color: #1E1F1A; border-color: #A6E22E; }
+.view-tabs button[aria-selected="true"] .rd { background: #1E1F1A; color: #A6E22E; }
+.textbody { font-size: 14.5px; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .opts button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.ac-close span.rd, .r-kick span.rd, .tlv-card span.rd { padding: 3.5px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.band-row button.ws-btn { padding: 0 12px 4px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.view-tabs button { padding: 1.5px 8px 0 5px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

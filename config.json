@@ -1,0 +1,75 @@
+{
+  "appName": "Infolink",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "home": "t_webpaper",
+  "defaultTheme": "leaf",
+  "readerWidth": 480,
+  "workspace": "example",
+  "bundleMarker": "tilde",
+  "tileScale": 1,
+  "logRequests": false,
+  "userAgent": "Mozilla/5.0 (Infolink personal knowledge organizer)",
+  "fetchTimeoutSeconds": 15,
+  "fetchMaxBytes": 3000000,
+  "archiveTimeoutSeconds": 120,
+  "kindLabels": {
+    "note": "T",
+    "image": "I",
+    "video": "V",
+    "audio": "A",
+    "web": "W",
+    "frame": "F"
+  },
+  "lexicon": {
+    "rejected": {
+      "frame": "review",
+      "role": "Submission"
+    },
+    "turned down": {
+      "frame": "review",
+      "role": "Submission"
+    },
+    "reviewed": {
+      "frame": "review",
+      "role": "Submission"
+    },
+    "because": {
+      "frame": "causation",
+      "role": "Effect"
+    },
+    "led to": {
+      "frame": "causation",
+      "role": "Cause"
+    },
+    "caused": {
+      "frame": "causation",
+      "role": "Cause"
+    },
+    "contradicts": {
+      "frame": "objection",
+      "role": "Objection"
+    },
+    "however": {
+      "frame": "objection",
+      "role": "Objection"
+    },
+    "shows that": {
+      "frame": "evidence",
+      "role": "Evidence"
+    },
+    "for example": {
+      "frame": "example",
+      "role": "Example"
+    },
+    "bought": {
+      "frame": "commerce",
+      "role": "Buyer"
+    },
+    "sold": {
+      "frame": "commerce",
+      "role": "Seller"
+    }
+  },
+  "locked": true
+}

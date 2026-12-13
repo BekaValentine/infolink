@@ -1,0 +1,54 @@
+/*
+  @name Metal Ice
+  @description Slate-blue panels with bevelled buttons, title-bar strips and ice-blue highlights.
+  @swatch #1B2430 #8FA3B5 #9ED8F0 #FFFFFF
+*/
+:root {
+  --logo: url("/static/themes/logos/metal-ice.svg");
+  --scheme: dark; --ground: #101720; --bone: #1F2A36; --paper: #1A2430; --black: #0A0F15;
+  --ink: #F2F5F8; --ink-2: #C9D3DC; --muted: #93A3B2; --line: #52657A; --hair: #2B3846;
+  --sage: #9ED8F0; --moss: #9ED8F0; --forest: #6E9CB8; --steel: #9ED8F0; --rust: #D07A5A; --camel: #E0C070; --pending: #A896D8;
+  --live: #9BD08A; --drift: #E0C070; --gone: #D07A5A;
+  --font: Tahoma, Verdana, Geneva, sans-serif; --font-display: Tahoma, Verdana, sans-serif;
+  --display-weight: 700; --display-tracking: .02em; --r: 0; --pill: 0; --accent: #9ED8F0; --text: #E4EAF0;
+  --band-bg: linear-gradient(180deg, #44586C 0%, #2A3846 100%); --band-ink: #FFFFFF; --band-ink-2: #DCE4EB; --band-line: #7F93A6;
+  --band-field: #121A23; --band-muted: #93A3B2; --band-hover: #52687D; --band-hover-line: #FFFFFF;
+  --ground-image: radial-gradient(1100px 700px at 30% 20%, rgba(90, 120, 150, .25), transparent 70%); --grain: 0;
+  --view-bg: rgba(20, 28, 38, .85); --panel-bg: #1A2430; --reader-bg: #18212C; --modal-bg: #1A2430;
+  --label: #93A3B2; --ring: #2B3846; --scroll-thumb: #52657A;
+  --tile-bg: #1F2B38; --tile-image: linear-gradient(180deg, #3D5064 0 18px, transparent 18px);
+  --tile-border: #7F93A6; --tile-radius: 0;
+  --tile-shadow: inset 1px 1px 0 rgba(255, 255, 255, .25), inset -1px -1px 0 rgba(0, 0, 0, .6);
+  --tile-hover: #FFFFFF;
+  --center-bg: #22303E; --center-image: linear-gradient(180deg, #6E8AA3 0, #415467 26px, transparent 26px);
+  --center-ink: #FFFFFF; --center-kick: #FFFFFF; --center-sub: #B5C3D0; --center-border: #C9D6E2;
+  --center-shadow: inset 1px 1px 0 rgba(255, 255, 255, .3), 0 0 0 1px #000, 0 14px 32px rgba(0, 0, 0, .5);
+  --plus-bg: #9ED8F0; --plus-ink: #0A0F15; --plus-hover: #C4E9F8;
+  --stretch-bg: #1F2A36; --wave-bg: #0A0F15; --wave-fg: #9ED8F0;
+  --rd-ink: #0A0F15; --k-note: #E4EAF0; --k-image: #9BD08A; --k-video: #9ED8F0; --k-audio: #E0C070; --k-web: #D07A5A; --k-frame: #A896D8;
+  --changed-bg: #2A2618; --changed-line: #6E6230; --del-bg: #2E1D18; --ins-bg: #1C2A1A; --role-filter: brightness(1.75) saturate(1.05);
+}
+.tile .kick { color: #FFFFFF !important; text-transform: uppercase; letter-spacing: .08em; line-height: 18px; margin: -8px -10px 4px; padding: 0 10px; }
+.tile.center .kick { line-height: 26px; margin: -14px -16px 6px; padding: 0 16px; }
+.btn, .view-tabs button, .actions button, .ghost-light { background: linear-gradient(180deg, #5A6F84, #34444F); border: 1px solid #000; color: #FFF;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, .3), inset -1px -1px 0 rgba(0, 0, 0, .5); }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: linear-gradient(180deg, #9ED8F0, #5E9DB8); color: #0A0F15; }
+.view, .modal-card, .pop, .tip { border-radius: 0; border: 1px solid #7F93A6; box-shadow: inset 1px 1px 0 rgba(255, 255, 255, .15), 0 0 0 1px #000; }
+.brand { text-transform: uppercase; letter-spacing: .3em; font-size: 17px; }
+.r-title, .view-title, .modal-card h2 { text-transform: uppercase; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .ws-acts button.btn { padding: 2px 13px 0 13px; }
+#view-tabs span.rd { padding: 2px 0 0 0; }
+.band-row button.ghost-light { padding: 0 15px 0 13px; }
+.bf-frames button { padding: 8.5px 10px 5.5px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.frames-list button { padding: 9px 10px 7px 10px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.idx-row span.rd { padding: 1px 0 1px 0; }
+.opts button.add-opt { padding: 6.5px 9px 5.5px 9px; }
+.qv .q-tabs button { padding: 10px 6px 8px 6px; }
+.r-tools button.btn.dark { padding: 2px 14px 0 12px; }
+/* end of text centring */

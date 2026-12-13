@@ -1,0 +1,66 @@
+/*
+  @name Amber HUD
+  @description Black glass with amber corner brackets and monospace readout type.
+  @swatch #050607 #F0A830 #3A2A10 #E8E0D0
+*/
+:root {
+  --logo: url("/static/themes/logos/amber-hud.svg");
+  --scheme: dark; --ground: #050607; --bone: #14110B; --paper: rgba(14, 12, 8, .92); --black: #000;
+  --ink: #F3E6CC; --ink-2: #E0C694; --muted: #A08C66; --line: #6B5124; --hair: #2B2214;
+  --sage: #F0A830; --moss: #F0A830; --forest: #C88A20; --steel: #F0A830; --rust: #E0603A; --camel: #F0A830; --pending: #C0A0E0;
+  --live: #A8D070; --drift: #F0A830; --gone: #E0603A;
+  --font: "Lucida Console", "Consolas", "Courier New", monospace; --font-display: "Trebuchet MS", Tahoma, sans-serif;
+  --display-weight: 700; --display-tracking: .12em; --r: 0; --pill: 0; --accent: #F0A830; --text: #EBDDBF;
+  --band-bg: #000; --band-ink: #F0A830; --band-ink-2: #E0C694; --band-line: #6B5124; --band-field: #0C0A06;
+  --band-muted: #8C7650; --band-hover: #1E180C; --band-hover-line: #F0A830;
+  --ground-image: repeating-linear-gradient(0deg, rgba(240, 168, 48, .03) 0 1px, transparent 1px 3px),
+    radial-gradient(900px 600px at 70% 40%, rgba(240, 168, 48, .07), transparent 70%); --grain: 0;
+  --view-bg: rgba(5, 6, 7, .6); --panel-bg: #0C0A06; --reader-bg: rgba(8, 7, 5, .96); --modal-bg: #0C0A06;
+  --label: #A08C66; --ring: rgba(240, 168, 48, .18); --scroll-thumb: #6B5124;
+  --tile-bg: rgba(20, 16, 9, .86);
+  --tile-image: linear-gradient(#F0A830, #F0A830) 0 0 / 12px 2px no-repeat, linear-gradient(#F0A830, #F0A830) 0 0 / 2px 12px no-repeat,
+    linear-gradient(#F0A830, #F0A830) 100% 100% / 12px 2px no-repeat, linear-gradient(#F0A830, #F0A830) 100% 100% / 2px 12px no-repeat;
+  --tile-border: #4A3818; --tile-radius: 0; --tile-shadow: none; --tile-hover: #F0A830;
+  --center-bg: rgba(240, 168, 48, .14);
+  --center-image: linear-gradient(#F0A830, #F0A830) 0 0 / 18px 3px no-repeat, linear-gradient(#F0A830, #F0A830) 0 0 / 3px 18px no-repeat,
+    linear-gradient(#F0A830, #F0A830) 100% 100% / 18px 3px no-repeat, linear-gradient(#F0A830, #F0A830) 100% 100% / 3px 18px no-repeat;
+  --center-ink: #FFE2A8; --center-kick: #F0A830; --center-sub: #C8AD7C; --center-border: #F0A830; --center-shadow: 0 0 24px rgba(240, 168, 48, .18);
+  --plus-bg: #F0A830; --plus-ink: #000; --plus-hover: #FFC45A;
+  --stretch-bg: #14110B; --wave-bg: #000; --wave-fg: #F0A830;
+  --rd-ink: #000; --k-note: #F3E6CC; --k-image: #A8D070; --k-video: #70C8E0; --k-audio: #F0A830; --k-web: #E0603A; --k-frame: #C0A0E0;
+  --changed-bg: #2A1F0A; --changed-line: #6B5124; --del-bg: #2A120A; --ins-bg: #18240C; --role-filter: brightness(1.7) saturate(1.1);
+}
+.brand { text-transform: uppercase; letter-spacing: .4em; font-size: 16px; }
+.btn, .view-tabs button, .actions button, .ghost-light { background: transparent; border: 1px solid #6B5124; color: #F0A830; text-transform: uppercase; letter-spacing: .1em; font-size: 11.5px; }
+.btn:hover, .view-tabs button:hover, .actions button:hover { border-color: #F0A830; background: rgba(240, 168, 48, .1); }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #F0A830; color: #000; border-color: #F0A830; }
+.view-tabs button[aria-selected="true"] .rd { background: #000; color: #F0A830; }
+.tile .kick, .k, .region-label { text-transform: uppercase; letter-spacing: .16em; }
+.tile.center .name, .r-title, .view-title, .modal-card h2 { text-transform: uppercase; }
+.view { border-color: #4A3818; border-radius: 0; }
+.modal-card, .pop, .tip { border-radius: 0; border: 1px solid #F0A830; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .opts button.btn, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 1.5px 13px 0 13px; }
+#view-tabs span.rd { padding: 3px 0 0 1.5px; }
+.ac-close span.rd, .r-kick span.rd, .tlv-card span.rd { padding: 2.5px 0 0 0; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.bf-frames button { padding: 9px 10px 5px 10px; }
+.bf-roles span.chip { padding: 3px 9px 1px 9px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 3.5px 0 0 0; }
+.frames-list button { padding: 9.5px 10px 6.5px 10px; }
+.gap-head button.btn, .q-bar button.btn.dark { padding: 1.5px 12px 0 14px; }
+.gz-also button.gz-tag { padding: 3px 8px 1px 8px; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node, .gz-root button.gz-node { padding: 5px 10px 3px 5px; }
+.idx-frames span.chip { padding: 3px 7px 0 7px; }
+.idx-row span.rd { padding: 2px 0 0 0; }
+.isl-ctl button, .ts-ctl button { padding: 2.5px 6px 0 6px; }
+.name span.rd { padding: 3px 0 0 0; }
+.opts button.add-opt { padding: 7.5px 9px 4.5px 9px; }
+.qv .q-tabs button { padding: 11px 6px 7px 6px; }
+.slot button.fill { padding: 4px 12px 2px 12px; }
+.view-tabs button { padding: 1.5px 8px 0 5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

@@ -1,0 +1,115 @@
+/*
+  @name Factory Pomo
+  @description Late-80s corporate postmodernism: Bauhaus and Constructivist revival, CAD grid paper, brick red, cobalt and ochre, hard offset shadows.
+  @swatch #D9D4C9 #1A1A1A #C8402B #2D4E9B
+
+  CARI describes Factory Pomo as clean, simple, referential forms drawing on
+  Memphis-Milano, the new visual language of CAD, and revivals of Bauhaus,
+  Russian Constructivism, WPA graphics and early industrial vernacular.
+*/
+:root {
+  --logo: url("/static/themes/logos/factorypomo.svg");
+  --ground: #D9D4C9;
+  --bone: #E8E3D8;
+  --paper: #F1EDE4;
+  --black: #1A1A1A;
+  --ink: #1A1A1A;
+  --ink-2: #3A3732;
+  --muted: #55514A;
+  --line: #A8A296;
+  --hair: #C6C0B3;
+  --sage: #2F7F7A;
+  --moss: #2F7F7A;
+  --forest: #1F4F4B;
+  --steel: #2D4E9B;
+  --rust: #C8402B;
+  --camel: #D9A53A;
+  --pending: #6B4C8A;
+  --font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: Futura, "Futura PT", "Century Gothic", "Avenir Next", "Trebuchet MS", sans-serif;
+  --display-weight: 700;
+  --display-tracking: .01em;
+  --r: 0;
+  --pill: 0;
+  --accent: #D9A53A;
+  --text: #1F1D1A;
+  --band-bg: #1A1A1A;
+  --band-ink: #F1EDE4;
+  --band-ink-2: #D9D4C9;
+  --band-line: #4A4740;
+  --band-field: #2A2926;
+  --band-muted: #9C978C;
+  --band-hover: #2F2D29;
+  --band-hover-line: #D9A53A;
+  --ground-image: linear-gradient(rgba(26, 26, 26, .07) 1px, transparent 1px) 0 0 / 24px 24px,
+    linear-gradient(90deg, rgba(26, 26, 26, .07) 1px, transparent 1px) 0 0 / 24px 24px;
+  --grain: .1;
+  --view-bg: rgba(241, 237, 228, .55);
+  --panel-bg: #F1EDE4;
+  --reader-bg: #EDE8DE;
+  --modal-bg: #F1EDE4;
+  --label: #55514A;
+  --ring: rgba(26, 26, 26, .22);
+  --scroll-thumb: #1A1A1A;
+  --tile-bg: #F1EDE4;
+  --tile-image: none;
+  --tile-border: #1A1A1A;
+  --tile-radius: 0;
+  --tile-shadow: 3px 3px 0 #1A1A1A;
+  --tile-hover: #C8402B;
+  --center-bg: #2D4E9B;
+  --center-image: radial-gradient(circle at calc(100% - 26px) 26px, #C8402B 0 13px, transparent 14px),
+    linear-gradient(90deg, transparent calc(100% - 6px), #D9A53A calc(100% - 6px));
+  --center-ink: #F1EDE4;
+  --center-kick: #CFD8EE;
+  --center-sub: #DCE3F3;
+  --center-border: #1A1A1A;
+  --center-shadow: 6px 6px 0 #1A1A1A;
+  --plus-bg: #D9A53A;
+  --plus-ink: #1A1A1A;
+  --plus-hover: #E8BD5E;
+  --stretch-bg: #E2DED2;
+  --wave-bg: #1A1A1A;
+  --wave-fg: #D9A53A;
+  --rd-ink: #F1EDE4;
+  --k-note: #1A1A1A;
+  --k-image: #2F7F7A;
+  --k-video: #2D4E9B;
+  --k-audio: #D9A53A;
+  --k-web: #C8402B;
+  --k-frame: #6B4C8A;
+}
+
+.band { box-shadow: inset 0 -4px 0 #D9A53A, inset 0 -8px 0 #C8402B, inset 0 -12px 0 #2D4E9B; padding-bottom: 12px; }
+.brand { font-family: var(--font-display); text-transform: uppercase; letter-spacing: .14em; }
+.k, .region-label, .tile .kick, .r-meta, .counts span { font-family: "Courier New", Courier, monospace; letter-spacing: .06em; }
+.tile { border-width: 1.5px; }
+.tile.center { border-width: 2px; }
+.tile.center .name { text-transform: uppercase; letter-spacing: .02em; }
+.r-title, .view-title, .modal-card h2 { text-transform: uppercase; }
+.view { border: 1.5px solid #1A1A1A; border-radius: 0; box-shadow: 6px 6px 0 rgba(26, 26, 26, .85); }
+.btn, .view-tabs button { border: 1.5px solid #1A1A1A; box-shadow: 2px 2px 0 #1A1A1A; }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #C8402B; border-color: #1A1A1A; color: #F1EDE4; }
+.view-tabs button[aria-selected="true"] .rd { background: #F1EDE4; color: #1A1A1A; }
+.rd { border-radius: 0; }
+.rd.audio { color: #1A1A1A; }
+.tile-add { border-radius: 0; }
+.modal-card, .pop { border-radius: 0; border: 1.5px solid #1A1A1A; box-shadow: 8px 8px 0 #1A1A1A; }
+.counts { border-top: 4px solid #1A1A1A; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#frm button.btn, .actions-row button.btn, .actions-row button.btn.dark, .form button.btn.dark, .gap-head button.btn, .q-bar button.btn.dark, .r-tools button.btn, .r-tools button.btn.dark, .ws-acts button.btn { padding: 3px 13px 0 13px; }
+.actions button, .band-row button.ghost-light { padding: 1.5px 14px 0 14px; }
+.band-row button.ws-btn { padding: 0 12px 3px 12px; }
+.bf-frames button { padding: 8px 10px 6px 10px; }
+.gz-kids button.gz-node, .gz-loose-row button.gz-node { padding: 4.5px 10px 3.5px 5px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.opts button.add-opt { padding: 7px 9px 5px 9px; }
+.qv .q-tabs button { padding: 10.5px 6px 7.5px 6px; }
+.rels li.rel-row .unlink { padding: 2.5px 7px 5.5px 7px; }
+.ts-ctl button { padding: 0 6px 3px 6px; }
+.ws-btn > span[aria-hidden="true"] { position: relative; top: -1.5px; }
+div.toast { padding: 11px 18px 9px 18px; }
+/* end of text centring */

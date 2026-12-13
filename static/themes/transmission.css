@@ -1,0 +1,60 @@
+/*
+  @name Transmission
+  @description Dark teal panels with scan lines. The focused thought gets a picture box and a blinking cursor.
+  @swatch #020607 #0E2A2E #5FE0D2 #E6FFFB
+*/
+:root {
+  --logo: url("/static/themes/logos/transmission.svg");
+  --scheme: dark; --ground: #020607; --bone: #0A1A1C; --paper: #071416; --black: #000;
+  --ink: #E6FFFB; --ink-2: #A8E8E0; --muted: #5E9C96; --line: #1F4E4A; --hair: #0F2A2A;
+  --sage: #5FE0D2; --moss: #5FE0D2; --forest: #2FA89C; --steel: #5FE0D2; --rust: #FF8A5C; --camel: #E8D27A; --pending: #B4A0F0;
+  --live: #5FE0D2; --drift: #E8D27A; --gone: #FF8A5C;
+  --font: Verdana, Tahoma, sans-serif; --font-display: Verdana, Tahoma, sans-serif;
+  --display-weight: 700; --display-tracking: .14em; --r: 0; --pill: 0; --accent: #5FE0D2; --text: #CFF4EF;
+  --band-bg: linear-gradient(180deg, #0B2224, #041011); --band-ink: #E6FFFB; --band-ink-2: #A8E8E0; --band-line: #2FA89C;
+  --band-field: #000; --band-muted: #5E9C96; --band-hover: #0F3436; --band-hover-line: #5FE0D2;
+  --ground-image: repeating-linear-gradient(0deg, rgba(95, 224, 210, .045) 0 1px, transparent 1px 4px); --grain: 0;
+  --view-bg: rgba(2, 8, 9, .7); --panel-bg: #071416; --reader-bg: #061113; --modal-bg: #071416;
+  --label: #5E9C96; --ring: rgba(95, 224, 210, .14); --scroll-thumb: #2FA89C;
+  --tile-bg: rgba(10, 34, 36, .88); --tile-image: linear-gradient(90deg, rgba(95, 224, 210, .9) 0 2px, transparent 2px);
+  --tile-border: #1F4E4A; --tile-radius: 0; --tile-shadow: none; --tile-hover: #5FE0D2;
+  --center-bg: #081C1E;
+  --center-image: repeating-linear-gradient(0deg, rgba(95, 224, 210, .22) 0 1px, transparent 1px 3px) 10px 10px / 54px 54px no-repeat,
+    linear-gradient(#0E3A3C, #0E3A3C) 10px 10px / 54px 54px no-repeat;
+  --center-ink: #FFFFFF; --center-kick: #5FE0D2; --center-sub: #8CCCC4; --center-border: #5FE0D2;
+  --center-shadow: 0 0 0 1px #000, 0 0 28px rgba(95, 224, 210, .2);
+  --plus-bg: #5FE0D2; --plus-ink: #001; --plus-hover: #A8F5EC;
+  --stretch-bg: #0A1A1C; --wave-bg: #000; --wave-fg: #5FE0D2;
+  --rd-ink: #001; --k-note: #E6FFFB; --k-image: #9BE07A; --k-video: #5FE0D2; --k-audio: #E8D27A; --k-web: #FF8A5C; --k-frame: #B4A0F0;
+  --changed-bg: #1C1E0A; --changed-line: #6E6A30; --del-bg: #2A120C; --ins-bg: #0A2A24; --role-filter: brightness(1.8) saturate(1.1);
+}
+/* the focused thought gets a picture box and a typing caret */
+.tile.center { padding-left: 76px; min-height: 76px; }
+.tile.center .name::after { content: "_"; color: #5FE0D2; animation: il-caret 1s steps(1) infinite; margin-left: 2px; }
+@keyframes il-caret { 50% { opacity: 0; } }
+.tile .kick, .k, .region-label, .brand, .view-tabs button, .actions button, .btn, .r-title, .view-title, .modal-card h2 { text-transform: uppercase; }
+.tile .kick { letter-spacing: .18em; font-size: 9.5px; }
+.brand { letter-spacing: .4em; font-size: 15px; }
+.btn, .view-tabs button, .actions button, .ghost-light { background: transparent; border: 1px solid #1F4E4A; color: #A8E8E0; letter-spacing: .12em; font-size: 11px; }
+.btn:hover, .view-tabs button:hover, .actions button:hover { border-color: #5FE0D2; color: #E6FFFB; background: rgba(95, 224, 210, .08); }
+.btn.dark, .view-tabs button[aria-selected="true"] { background: #5FE0D2; color: #001; border-color: #5FE0D2; }
+.view-tabs button[aria-selected="true"] .rd { background: #001; color: #5FE0D2; }
+.view, .modal-card, .pop, .tip { border-radius: 0; border: 1px solid #1F4E4A; }
+.modal-card, .pop, .tip { border-color: #5FE0D2; }
+.reader { border-left: 1px solid #2FA89C; }
+
+/* Text centring: this theme's fonts sit their letters and symbols off the middle of a box, so these
+   paddings move the text back to the centre of each button and circle. */
+.add-compass .opts.col .btn { flex-shrink: 0; }
+#view-tabs span.rd { padding: 2px 0 0 1.5px; }
+.actions button { padding: 0 13px 0 15px; }
+.actions-row button.btn, .actions-row button.btn.dark, .ws-acts button.btn { padding: 0 12px 0 14px; }
+.bf-frames button { padding: 8.5px 10px 5.5px 10px; }
+.cur span.rd, .gz-node span.rd, span.rd { padding: 1.5px 0 0 0; }
+.frames-list button { padding: 9px 10px 7px 10px; }
+.idx-frames span.chip { padding: 2px 7px 0 7px; }
+.idx-row span.rd { padding: 1px 0 1px 0; }
+.opts button.add-opt { padding: 6.5px 9px 5.5px 9px; }
+.q-bar button.btn.dark, .r-tools button.btn { padding: 0 12.5px 0 13.5px; }
+.qv .q-tabs button { padding: 10px 6px 8px 6px; }
+/* end of text centring */

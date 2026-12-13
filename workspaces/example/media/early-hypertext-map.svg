@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1200" height="700" fill="#E9E5DC"/>
+<text x="60" y="80" font-size="40" font-weight="700" fill="#1E1F1C" letter-spacing="-1">Early hypertext systems</text>
+<text x="60" y="112" font-size="15" fill="#6B6A63" letter-spacing="2">RESEARCH · PERSONAL COMPUTERS · NETWORK</text>
+<path d="M120 420 H1080" stroke="#1E1F1C" stroke-width="10" stroke-linecap="round"/>
+<path d="M120 420 C300 420 300 560 480 560 H760" stroke="#5E6B4E" stroke-width="10" fill="none" stroke-linecap="round"/>
+<path d="M480 300 H1080" stroke="#A07F5B" stroke-width="10" stroke-linecap="round"/>
+<g font-size="17" fill="#1E1F1C">
+<circle cx="120" cy="420" r="16" fill="#F4F1EA" stroke="#1E1F1C" stroke-width="6"/><text x="92" y="470">NLS 1968</text>
+<circle cx="260" cy="420" r="16" fill="#F4F1EA" stroke="#1E1F1C" stroke-width="6"/><text x="220" y="390">FRESS 1968</text>
+<circle cx="400" cy="420" r="16" fill="#F4F1EA" stroke="#1E1F1C" stroke-width="6"/><text x="360" y="470">ZOG 1975</text>
+<circle cx="480" cy="560" r="16" fill="#F4F1EA" stroke="#5E6B4E" stroke-width="6"/><text x="440" y="610">NoteCards</text>
+<circle cx="620" cy="560" r="16" fill="#F4F1EA" stroke="#5E6B4E" stroke-width="6"/><text x="580" y="610">Intermedia</text>
+<circle cx="760" cy="560" r="16" fill="#F4F1EA" stroke="#5E6B4E" stroke-width="6"/><text x="720" y="610">Microcosm</text>
+<circle cx="480" cy="300" r="16" fill="#F4F1EA" stroke="#A07F5B" stroke-width="6"/><text x="440" y="270">Guide 1986</text>
+<circle cx="660" cy="300" r="16" fill="#F4F1EA" stroke="#A07F5B" stroke-width="6"/><text x="610" y="270">HyperCard 1987</text>
+<circle cx="840" cy="300" r="16" fill="#F4F1EA" stroke="#A07F5B" stroke-width="6"/><text x="790" y="270">Storyspace</text>
+<circle cx="1080" cy="420" r="22" fill="#1E1F1C"/><text x="1010" y="475" font-weight="700">World Wide Web 1991</text>
+</g></svg>
